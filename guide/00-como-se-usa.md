@@ -2,7 +2,7 @@
 
 ## 0.1 Qué es iris-brand
 
-`iris-brand` es el sistema de marca de iris en un solo repo: los design tokens, este manual, el
+`iris-brand` es el sistema de marca de Iris en un solo repo: los design tokens, este manual, el
 logo, las fuentes y las piezas terminadas. Es público, porque todo lo que tiene es público por
 naturaleza (un logo, colores, fuentes con licencia OFL).
 
@@ -74,8 +74,8 @@ Hay dos capas. Los **primitivos** son la paleta cruda; los **semánticos** dicen
 
 ## 0.6 Qué cubre
 
-- **Cubre** todo lo que sale de iris: la landing, las piezas, las redes, las OG, el banner, los
-  documentos y las propuestas, lo que se diseña en Claude Design y la presencia de iris adentro de
+- **Cubre** todo lo que sale de Iris: la landing, las piezas, las redes, las OG, el banner, los
+  documentos y las propuestas, lo que se diseña en Claude Design y la presencia de Iris adentro de
   Claude. También los valores que una app usa cuando adopta la marca.
 - **No cubre** el código de las apps ni sus componentes: no hay todavía una librería de componentes
   compartida. Cuando la haya, se construye sobre estos mismos tokens.

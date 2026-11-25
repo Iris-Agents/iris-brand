@@ -150,7 +150,7 @@ El largo de línea está en `layout.measure.lede` (60), `layout.measure.prose` (
 - Plex Sans 500 de 12 px, en mayúsculas, con +0,08em, en `text.tertiary`.
 - Sans y no mono: la mono en mayúsculas se lee como una terminal.
 - En el HTML se escribe en minúscula normal («Hoy en tu cuenta») y el CSS lo pasa a mayúsculas.
-- Nunca lleva «iris»: saldría «IRIS».
+- Nunca lleva «Iris»: saldría «IRIS».
 - Los encabezados de una tabla usan el mismo estilo.
 - **En una pieza de redes**, el eyebrow de arriba de todo es la línea de contexto: va en una pill y
   en `text.primary`, no en `text.tertiary` (capítulo 15, 15.6).

@@ -1,6 +1,6 @@
 # 07 · Datos y gráficos
 
-Un dato de iris es un hecho: dice cuánto, de cuándo es y de dónde salió. Un gráfico es la forma más
+Un dato de Iris es un hecho: dice cuánto, de cuándo es y de dónde salió. Un gráfico es la forma más
 rápida de mostrar un hecho, no un adorno. Es el principio «hechos, no adjetivos» (capítulo 01)
 llevado a los números.
 
@@ -43,7 +43,7 @@ llevado a los números.
 - **Las etiquetas de los ejes y los valores** van en `text.tertiary`: cifras en la sans, horas y
   fechas cortas en mono. La grilla es mínima: las líneas que hacen falta para leer el valor.
 
-## 7.3 Lo que un gráfico de iris no hace
+## 7.3 Lo que un gráfico de Iris no hace
 
 - **No usa colores de estado como series.** El ámbar, el verde y el rojo son estados, no categorías.
   Si hace falta marcar un evento sobre la serie (un fallo, una aprobación), va su glifo de 10 px con

@@ -271,7 +271,7 @@ de teléfono:
   no está tipeado ni rearmado.
 - [ ] Con foto, persona, gráfico o mucho contenido, va en monocromo (15.5).
 - [ ] El mensaje de la persona va en la casilla o en la burbuja, bien escrito (capítulo 09, 9.11);
-  la respuesta de iris va sin globo, con el nombre real de la tool (15.7).
+  la respuesta de Iris va sin globo, con el nombre real de la tool (15.7).
 - [ ] Lo único lleno es «Aprobar»: la pill del OK es neutra (15.7), y la del descuento también, con
   el texto en petróleo.
 - [ ] No hay cartón ni texturas, verde claro, rosa ni violeta, ni los colores de Mercado Libre o

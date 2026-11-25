@@ -1,6 +1,6 @@
-# Piezas de redes de iris
+# Piezas de redes de Iris
 
-Las piezas de redes de iris para el Instagram **@iris_agents** y la página de Facebook
+Las piezas de redes de Iris para el Instagram **@iris_agents** y la página de Facebook
 **«Iris Agents»**: la foto de perfil, la portada, las destacadas y las plantillas de vidrio de los
 posts.
 Cada pieza es un HTML editable; la PNG sale de renderizarlo.

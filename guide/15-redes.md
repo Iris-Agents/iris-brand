@@ -1,6 +1,6 @@
 # 15 · Redes v2: el vidrio
 
-La identidad de iris en redes desde octubre de 2026. Es la misma marca que la app (el nombre, el
+La identidad de Iris en redes desde octubre de 2026. Es la misma marca que la app (el nombre, el
 logo, las tipografías, el negro y el blanco, el petróleo, los estados y la honestidad con los datos),
 dicha de una forma más visual y menos técnica, para un vendedor que scrollea entre otras cien
 publicaciones.
@@ -16,7 +16,7 @@ Este capítulo queda con lo propio de redes, que está listado en un solo lugar:
 
 Lo que cambia respecto de los tres registros del capítulo 11, en una línea: **el vidrio sobre una
 sola luz de color reemplaza al sello, entran el ámbar como color de tema, los pesos 600 y 700, los
-íconos, la casilla y la burbuja del mensaje, la vocera y la mascota.** Lo demás sigue
+íconos, la casilla y la burbuja del mensaje y la vocera.** Lo demás sigue
 igual.
 
 La hoja de estilos es `pieces/redes/_base/vidrio.css`; las plantillas de ejemplo, en
@@ -32,7 +32,7 @@ más**: la foto, el vidrio o la cantidad de contenido. Si sobra algo, se saca. L
 son el punto de partida; la pieza la decide quien la arma (una persona o el agente de contenido)
 según la imagen, lo que se demuestra y la red donde se publica.
 
-**Lo que no cambia de una pieza a otra**, para que todas se reconozcan como de iris:
+**Lo que no cambia de una pieza a otra**, para que todas se reconozcan como de Iris:
 - **el marco:** el vidrio con su margen, sobre el fondo de su variante y con su luz detrás (el plano
   de LinkedIn va sin luz);
 - **el contexto**, arriba a la izquierda, en la lámina que abre (15.6; cuándo puede faltar, en el
@@ -46,14 +46,14 @@ Lo que cambia es la variante, la forma del vidrio y el contenido.
 
 ## 15.2 La familia: cuatro variantes
 
-Base blanco y negro de iris, con un toque del petróleo o del ámbar de la marca. Los pares negro y
+Base blanco y negro de Iris, con un toque del petróleo o del ámbar de la marca. Los pares negro y
 blanco son el modo noche y el modo día de la misma pieza.
 
 | Variante | Fondo | Luz | Frase | Para qué |
 |---|---|---|---|---|
-| **N1a** | negro `#0A0A09` | `backlight.iris` del oscuro, #0B3A44 | `signature.phrase` del oscuro, #B9D3D8 | Qué hace iris: casos, preguntas a la cuenta, datos |
+| **N1a** | negro `#0A0A09` | `backlight.iris` del oscuro, #0B3A44 | `signature.phrase` del oscuro, #B9D3D8 | Qué hace Iris: casos, preguntas a la cuenta, datos |
 | **N1b** | negro `#0A0A09` | `backlight.attention` del oscuro, #6A4314 | blanco | Lo que te toca: una decisión que espera tu OK |
-| **N2a** | blanco de día `#E9E9E6` | `backlight.iris` del claro, #BFD8DC | `signature.phrase` del claro, #0B4A57 | Qué hace iris |
+| **N2a** | blanco de día `#E9E9E6` | `backlight.iris` del claro, #BFD8DC | `signature.phrase` del claro, #0B4A57 | Qué hace Iris |
 | **N2b** | blanco de día `#E9E9E6` | `backlight.attention` del claro, #F2D6AE | negro | Lo que te toca: una decisión que espera tu OK |
 
 El blanco de día (`brand.day-white`, uno solo para las dos variantes blancas) es un poco más gris
@@ -126,7 +126,7 @@ pesos, y van sólo donde dice esta tabla.
 
 Una pieza de 1080 se ve en el teléfono a unos 390 px, a 0,36 de su tamaño. Los tamaños de abajo
 están pensados para esa vista: el contexto se tiene que leer en el primer segundo, y la línea de la
-herramienta, que es la prueba de que iris trabaja, no puede quedar en un susurro.
+herramienta, que es la prueba de que Iris trabaja, no puede quedar en un susurro.
 
 | Estilo | Familia y peso | Tamaño en 1080 | Color |
 |---|---|---|---|
@@ -159,7 +159,7 @@ herramienta, que es la prueba de que iris trabaja, no puede quedar en un susurro
 | Pill | Estado |
 |---|---|
 | ● Espera tu OK | te toca. Neutra como las demás: el ● en ámbar es su único color y la palabra va en 600. |
-| ◐ Leyendo tu cuenta | iris trabajando. Verde sólo en el glifo. |
+| ◐ Leyendo tu cuenta | Iris trabajando. Verde sólo en el glifo. |
 | ○ Esperando al comprador | esperando a un tercero. |
 | ✓ Listo | resuelto, en gris. |
 | ✕ No se pudo leer | falló. |
@@ -193,8 +193,8 @@ y roles (`users`), conectar (`plug`), fechas (`calendar`), hora (`clock`), métr
 - **Casilla** (`.casilla`): el mensaje por enviar, con el botón de enviar, una flecha hacia arriba
   (`arrow-up`) en un círculo lleno. Vacía, con «Escribí tu pregunta…» y el botón apagado.
 - **Burbuja** (`.burbuja`): el mensaje ya enviado, con «Enviado · hora» debajo (`check-check`). Si
-  la pieza ya muestra la respuesta de iris, la pregunta se envió: va en burbuja, no en la casilla.
-- **La respuesta de iris va sin globo**, sobre el vidrio, como en la app, y empieza con la línea
+  la pieza ya muestra la respuesta de Iris, la pregunta se envió: va en burbuja, no en la casilla.
+- **La respuesta de Iris va sin globo**, sobre el vidrio, como en la app, y empieza con la línea
   «tool · estado» (capítulo 08, 8.4).
 
 Cómo se escribe el mensaje, la respuesta y el contexto: capítulo 09, 9.11.
@@ -208,7 +208,7 @@ Dos tipos de posts:
   (`data.highlight`, capítulo 07); el ámbar, sólo con el ● de una decisión. Sin la vocera; si hay
   una cara, es una persona real del equipo que lo autorizó (capítulo 11, 11.14). Los datos llevan
   su fuente.
-- **De producto** (casos de uso, lo que hace iris): el vidrio de redes en su versión más sobria,
+- **De producto** (casos de uso, lo que hace Iris): el vidrio de redes en su versión más sobria,
   clase `.linkedin-producto`: una luz suave, una sola idea, lo mínimo para entenderla.
 
 En los posts de LinkedIn la frase va sin cursiva; el banner del perfil y la portada de la página son
@@ -219,22 +219,18 @@ profesional, para el equipo y quien decide en la empresa.
 
 ## 15.9 Tono y la vocera
 
-**Tono.** De vos y preciso con los números, como dice el capítulo 09. La temperatura cambia por
-formato:
+**Tono.** Uno solo, en todos los formatos: el del experto que resuelve. Serio, claro y preciso con
+los números, de vos, sin chistes ni modismos. «Domingo, 22 hs. Tenés 7 preguntas sin responder y
+mañana arranca la semana. Iris te dice cuáles son y te deja las respuestas listas.»
 
-- **Base, «colega que sabe»:** cercano, claro, tranquilo. «Domingo, 22 hs. Tenés 7 preguntas sin
-  responder y mañana arranca la semana. iris te dice cuáles son y te deja las respuestas listas.»
-- **Reels y humor, «canchero»:** situaciones que todo vendedor reconoce. «Domingo a la noche y el
-  celu no para: 7 preguntas sin contestar. Y la de la cafetera ya te la hicieron tres veces.»
+Siguen valiendo las reglas de copy del 09 (9.2): la superioridad con su dato al lado, sin métricas
+inventadas y con las cifras de ejemplo marcadas.
 
-Siguen valiendo las reglas de copy del 09 (9.2): sin superlativos, sin métricas inventadas, cifras
-de ejemplo marcadas, nada de «MCP».
-
-**La vocera.** Una persona generada con IA estilo UGC: la cara de iris, que habla de vendedor a
+**La vocera.** Una persona generada con IA estilo UGC: la cara de Iris, que habla de vendedor a
 vendedor. Su receta (quién es, cómo se ve, cómo habla y dónde aparece) vive en la skill de la
 sesión de contenido, para que salga siempre igual. La marca fija esto:
-- es energética, transmite confianza y tiene una voz atractiva: habla con ganas y seguridad, sin
-  gritar ni vender de más;
+- es seria y segura, transmite confianza y habla como una experta: clara, sin gritar, sin chistes
+  y sin vender de más;
 - aparece en lugares luminosos y variados del negocio (un centro logístico, un estudio de fotos de
   producto, un local, una oficina, la calle), nunca como alguien que transmite desde su casa ni en
   luz oscura;
@@ -243,10 +239,6 @@ sesión de contenido, para que salga siempre igual. La marca fija esto:
 
 Con la vocera en la pieza, va en monocromo (15.5). No va en los posts corporativos de LinkedIn. El
 capítulo 01 (1.5) prohíbe personas en la marca de la app; en redes, la vocera es la excepción.
-
-**La mascota** va con su receta de la sesión de contenido, siempre igual. Es un personaje: nunca
-reemplaza al logo ni va al lado del lockup (capítulo 03), y la pieza dice que es un personaje
-generado con IA.
 
 ## 15.10 Lo propio de redes y lo que pasó a la marca
 

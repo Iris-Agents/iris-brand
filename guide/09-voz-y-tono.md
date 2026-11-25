@@ -1,7 +1,7 @@
 # 09 · Voz y tono
 
-iris habla como el mejor empleado que tuviste: sabe todo de tu cuenta, resuelve antes de que se lo
-pidas y te consulta cuando hay plata en juego. Sus rasgos están en el capítulo 01 (1.4).
+Iris habla como un experto: serio, preciso y seguro. Sabe todo de tu cuenta, domina el oficio de
+vender y la tecnología, y lo demuestra con datos. Sus rasgos están en el capítulo 01 (1.4).
 
 Le habla a quien decide: el dueño que vende solo o con un equipo chico, o la empresa y la agencia
 que manejan varias cuentas. Los dos tienen poco tiempo para leer y miran cifras; quieren saber qué
@@ -9,7 +9,7 @@ se hizo, qué falló y qué les toca decidir. Cómo cambia el registro con cada 
 
 Lo que se promete: **trabaja solo donde vos lo dejás; si no decidiste, te espera.**
 Cómo se cuenta: arrancás aprobando todo y le vas soltando lo que quieras a medida que confiás,
-hasta automatizar todo si querés. La confianza la da el dueño; iris se la gana acertando.
+hasta automatizar todo si querés. La confianza la da el dueño; Iris se la gana acertando.
 Lo que no se promete nunca: piloto automático, que reemplaza a tu equipo, una IA que hace todo sin
 que lo decidas.
 
@@ -22,7 +22,7 @@ que lo decidas.
 | **Preciso** | Decí el número, la fecha y contra qué se midió. | «Vendió 27 en 7 días; leído hoy a las 10:40.» | «Vendé más.» |
 | **Callado** | Una idea por oración, sin adjetivos. | «Contestó la pregunta a las 09:12.» | «Respuestas rápidas, precisas y humanas.» |
 | **Honesto** | Decí lo que no sabés. «No lo leí» no es lo mismo que «no tiene». | «No pude leer el stock de esa variante.» | «No tiene stock», cuando nadie lo leyó. |
-| **Del dueño** | Hablale a quien decide, de vos. La autonomía la da el dueño; iris no se la toma. | «Lo que no decidiste, te espera.» · «Espera tu OK.» | «Se encarga de todo sin que hagas nada.» · «Los usuarios pueden configurar permisos.» |
+| **Del dueño** | Hablale a quien decide, de vos. La autonomía la da el dueño; Iris no se la toma. | «Lo que no decidiste, te espera.» · «Espera tu OK.» | «Se encarga de todo sin que hagas nada.» · «Los usuarios pueden configurar permisos.» |
 
 ---
 
@@ -34,13 +34,14 @@ Vienen de la landing de la primera versión, que se borra; las reglas quedan.
    el cero también se muestra. Una cifra de ejemplo se marca como tal.
 2. **Sin evidencia no hay página.** Ni página, ni promesa, ni glifo lleno.
 3. **Se comparan categorías, nunca marcas.** No se nombra a ningún competidor.
-4. **iris nunca es un «bot».**
-5. **Sin jerga.** Nada de «MCP», «API», «endpoint», «orquestación» ni «AI-first» fuera de la
-   documentación técnica. Se dice «conectá tu cuenta a Claude».
+4. **Iris nunca es un «bot».**
+5. **Sin jerga que no aporta.** Nada de «endpoint», «orquestación» ni «AI-first» fuera de la
+   documentación técnica. «Iris MCP» es el nombre del conector y se usa; para explicarlo se dice
+   «conectá tu cuenta de Mercado Libre a Claude».
 6. **El argumento es un resultado, uno por pieza:** velocidad, margen, reputación, control o
    tiempo (9.13).
-7. **Sólo se promete lo que existe.** Se nombran los clientes de IA donde iris está probado (hoy,
-   Claude y ChatGPT), y nunca datos de otros vendedores: iris lee sólo la cuenta que el dueño conectó.
+7. **Sólo se promete lo que existe.** Se nombran los clientes de IA donde Iris está probado (hoy,
+   Claude y ChatGPT), y nunca datos de otros vendedores: Iris lee sólo la cuenta que el dueño conectó.
 8. **En una demo se dice qué está acelerado y qué está tapado.**
 9. **Nuestra anotación nunca se parece a la palabra del producto.** Si explicamos una captura, la
    nota lleva su propio rótulo.
@@ -50,8 +51,8 @@ Vienen de la landing de la primera versión, que se borra; las reglas quedan.
     publicaciones». Los errores dicen qué pasó y cómo se arregla. Un vacío es una instrucción, con
     el botón que lo llena.
 12. **Un «no» nunca sale solo**: va con lo que sí hay.
-13. **Sin superlativos sobre el producto**: el mejor del mercado, el único, el más rápido. «El mejor
-    empleado que tuviste» describe cómo habla iris; no se compara con nadie.
+13. **La superioridad se demuestra.** Decir que Iris es técnicamente superior, o que da una ventaja
+    abismal, va con su dato o su caso al lado. «El único» no va: hay otros conectores.
 14. **Cifras exactas en la página, y un piso redondo en la meta** (la descripción para buscadores
     envejece mejor con «más de 450» que con «467»). Se eligen unidades que se sienten: «27 por
     día», no «800 por mes».
@@ -62,10 +63,10 @@ Vienen de la landing de la primera versión, que se borra; las reglas quedan.
 
 ## 9.3 En lo público, el resultado
 
-Adentro trabajan tres agentes (Cliente, Producto y Vendedor). Afuera se vende una sola cosa: iris.
+Adentro trabajan tres agentes (Cliente, Producto y Vendedor). Afuera se vende una sola cosa: Iris.
 
 - **En lo público** (banner, redes, landing, OG, video) cada fila y cada frase dicen qué logró
-  iris: «Contestó 40 preguntas», «Resolvió 3 reclamos», «Generó 3 ventas adicionales», «Adhirió a
+  Iris: «Contestó 40 preguntas», «Resolvió 3 reclamos», «Generó 3 ventas adicionales», «Adhirió a
   una promoción», «Mejoró la reputación». Sin «Cliente ·», «Producto ·» ni «Vendedor ·»: quien ve
   la pieza todavía no usó la app.
 - **En la app** los agentes se nombran por su rol, como etiqueta gris: «Producto · recuperó el
@@ -77,10 +78,10 @@ Adentro trabajan tres agentes (Cliente, Producto y Vendedor). Afuera se vende un
 ## 9.4 El nombre en el texto
 
 Las reglas completas están en el capítulo 02. Lo que más se olvida al escribir:
-- **«iris»** va en minúscula, también al abrir una oración, y sin artículo: «iris resolvió el
-  reclamo».
+- **«Iris»** va con mayúscula y sin artículo: «Iris resolvió el reclamo». En minúscula, sólo en el
+  logotipo.
 - **«Iris Agents»** con mayúsculas es sólo el nombre formal de la empresa.
-- Lo que hace iris se cuenta con verbos, no con módulos con nombre propio: «iris Reclamos» no
+- Lo que hace Iris se cuenta con verbos, no con módulos con nombre propio: «Iris Reclamos» no
   existe.
 
 ---
@@ -106,9 +107,9 @@ Las reglas completas están en el capítulo 02. Lo que más se olvida al escribi
 
 ## 9.6 Hacia el comprador
 
-- **iris nunca firma.** Lo que lee un comprador (una respuesta, un mensaje, la solución de un
+- **Iris nunca firma.** Lo que lee un comprador (una respuesta, un mensaje, la solución de un
   reclamo) habla con la voz del vendedor, en su tono y con sus datos.
-- **La marca no aparece en la vidriera**: ni «respondido por iris», ni el ícono, ni un pie.
+- **La marca no aparece en la vidriera**: ni «respondido por Iris», ni el ícono, ni un pie.
 - Las reglas de voz de este capítulo valen igual (preciso, callado, honesto); el trato y el
   registro son los que eligió el vendedor.
 
@@ -163,15 +164,15 @@ sigue con datos de ejemplo.
 
 - **El consentimiento se guarda.** Por escrito (un mail o un documento firmado), con la fecha, el
   uso que autoriza y el texto exacto que aprobó. Se guarda fuera de este repo, en el registro
-  privado de iris. Sin consentimiento guardado, no se publica.
+  privado de Iris. Sin consentimiento guardado, no se publica.
 - **Qué se puede mostrar:** el nombre de la persona (y el de su tienda, si lo autorizó), su rubro,
   la cita textual y las cifras que la persona aprobó, cada una con su fecha y contra qué se midió
   («95 de 100 preguntas respondidas en 3 días, agosto de 2026»). Nada que no esté en el texto
   aprobado: no se edita la cita ni se redondea una cifra.
 - **El permiso se puede retirar.** Si la persona lo retira, la pieza se baja de donde se pueda, no
   se vuelve a usar y se anota la fecha del retiro junto al consentimiento.
-- **Mercado Libre sigue igual:** no va en titulares ni en pauta paga aunque la persona venda ahí. Si
-  hace falta, va como un hecho chico («vende en Mercado Libre»), y su logo sólo como apoyo (capítulo 12).
+- **Mercado Libre sigue igual:** no va en titulares, aunque la persona venda ahí. Va como un hecho
+  («vende en Mercado Libre»), también en un anuncio, y su logo sólo como apoyo (capítulo 12).
 - **Se ve como testimonio:** la cita lleva el nombre y la fecha. Una pieza con un testimonio no
   lleva «Datos de ejemplo.»: o es real y aprobada, o es de ejemplo, nunca las dos en la misma pieza.
 
@@ -180,7 +181,7 @@ sigue con datos de ejemplo.
 ## 9.11 La conversación en redes
 
 - **Quién dijo qué.** En una pieza, lo que escribe la persona va en la casilla, si está por
-  enviarse, o en la burbuja, si ya se envió; lo que contesta iris va sin globo y empieza con la línea
+  enviarse, o en la burbuja, si ya se envió; lo que contesta Iris va sin globo y empieza con la línea
   «tool · estado». Sin avatar, sin columnas por turno y sin los tres puntitos de «escribiendo».
   Cómo se dibuja cada uno, en el capítulo 15 (15.7); la pieza entera es el intercambio (capítulo
   08, 8.9).
@@ -194,7 +195,7 @@ sigue con datos de ejemplo.
 - **La línea de contexto**, la de arriba de todo en una pieza de redes, dice el tema, la campaña o
   la fecha en una a tres palabras y sin punto («Precios», «Aprobaciones», «Domingo, 22 hs»), o para
   quién es («Para vendedores de Mercado Libre»). A la derecha, si hay una fecha real, va cuándo
-  («Faltan 2 semanas»). Nunca lleva «iris», porque sale en mayúsculas. La lleva la lámina que abre:
+  («Faltan 2 semanas»). Nunca lleva «Iris», porque sale en mayúsculas. La lleva la lámina que abre:
   un post, una story, la portada de un carrusel. Puede faltar donde el tema ya está a la vista, como
   en un titular con una pieza propia o en el interior y el cierre de un carrusel. Si nombra a
   Mercado Libre, sigue el capítulo 12. La letra y la pill, en el capítulo 15 (15.6).
@@ -205,18 +206,15 @@ sigue con datos de ejemplo.
 
 Es la misma personalidad; cambia a quién le duele y cómo se cuenta.
 
-- **Con el vendedor** (Instagram, TikTok, X): cómplice y directo. Segunda persona, voseo y alguna
-  expresión del rubro («¿hay stock?», «el finde»). Lo que se destaca: cuánto te queda de verdad
-  cada venta, las ventas que no se escapan, las horas libres. «Vendiste más este mes. ¿Ganaste
-  más?»
+- **Con el vendedor** (Instagram, TikTok, X): serio y directo. Segunda persona, voseo y las palabras
+  del rubro, sin modismos. Lo que se destaca: cuánto te queda de verdad cada venta, las ventas que
+  no se escapan, las horas libres. «Vendiste más este mes. ¿Ganaste más?»
 - **Con la empresa y la agencia** (LinkedIn): ejecutivo y cercano. Habla de «tu equipo» y «tus
   cuentas», de vos y sin modismos. Lo que se destaca: crecer en cuentas sin sumar gente al mismo
   ritmo, la reputación de cada cuenta, el control del equipo y que cada respuesta tiene su porqué.
   «Con diez cuentas, tu equipo llega. Con la número once, alguien se queda hasta tarde.»
-- **Con humor** (X y los reels): irónico y rápido, sobre situaciones que cualquier vendedor
-  reconoce, y sobre iris misma. Nunca del comprador como persona, de la competencia ni de política.
-  Si hay que explicar el chiste, no va. La temperatura de cada formato de redes, en el capítulo 15
-  (15.9).
+- **Sin humor.** Iris no hace chistes ni ironías: la seriedad es parte de lo que demuestra. El tono
+  de redes, en el capítulo 15 (15.9).
 
 ---
 
@@ -224,14 +222,14 @@ Es la misma personalidad; cambia a quién le duele y cómo se cuenta.
 
 Valen para Instagram, LinkedIn, X, la web y los mensajes directos.
 
-1. **Primero el problema, después iris.** La primera línea nombra algo que el lector vive: una
-   venta perdida, un margen que se va, un reclamo un domingo. iris aparece en la segunda o la
+1. **Primero el problema, después Iris.** La primera línea nombra algo que el lector vive: una
+   venta perdida, un margen que se va, un reclamo un domingo. Iris aparece en la segunda o la
    tercera.
 2. **Un resultado por pieza.** Velocidad, margen, reputación, control o tiempo: si hay dos, son dos
    piezas.
 3. **Mostrar, no prometer.** Un caso, una cifra, una captura o una pregunta real que se le puede
    hacer a la cuenta. Con datos de ejemplo, la pieza dice «Datos de ejemplo.».
-4. **El control siempre a la vista.** Toda pieza que muestra a iris actuando deja claro, aunque sea
+4. **El control siempre a la vista.** Toda pieza que muestra a Iris actuando deja claro, aunque sea
    en una línea, que vos elegís qué hace sola y qué te consulta: todo es configurable, también lo
    que toca plata. Nunca «siempre espera tu OK»: depende de cómo la configuró cada cuenta.
 5. **Frases cortas.** Menos de 20 palabras por frase, de vos y sin jerga (9.2).

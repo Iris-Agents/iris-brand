@@ -4,18 +4,18 @@
 
 | Forma | Qué es | Dónde va |
 |---|---|---|
-| **iris** | El producto y el sujeto de la experiencia: con quien trabaja el dueño. | En todo texto corrido, en titulares, en la interfaz, en un mail, en una bio. |
+| **Iris** | El producto y el sujeto de la experiencia: con quien trabaja el dueño. | En todo texto corrido, en titulares, en la interfaz, en un mail, en una bio. |
 | **iris agents** | Lo que dice el logotipo. | Sólo como dibujo, en el logotipo y en el lockup (capítulo 03). No se tipea en un texto. |
 | **Iris Agents** | El nombre formal de la empresa. | La página de empresa (LinkedIn, la página de Facebook «Iris Agents»), facturas, contratos, legales y el descargo del pie. |
 
-## 2.2 Cómo se escribe «iris»
+## 2.2 Cómo se escribe «Iris»
 
-- **Siempre en minúscula**, también al empezar una oración o un título: «iris contestó 40
-  preguntas.»
-- **Sin artículo:** «iris resolvió el reclamo», no «el iris» ni «la iris».
-- **No se traduce.** Es «iris» en castellano, en portugués y en inglés.
+- **Con mayúscula**, como cualquier nombre: «Iris contestó 40 preguntas.» En minúscula va sólo en
+  el logotipo, que es un dibujo (capítulo 03).
+- **Sin artículo:** «Iris resolvió el reclamo», no «el Iris» ni «la Iris».
+- **No se traduce.** Es «Iris» en castellano, en portugués y en inglés.
 - **No se escribe en un antetítulo en mayúsculas** (el eyebrow, capítulo 05): saldría «IRIS».
-- En una URL, un usuario o un archivo, también en minúscula.
+- En una URL, un usuario o un archivo, en minúscula: `iris-agents.com`, `@iris_agents`.
 
 ## 2.3 Datos fijos
 
@@ -27,20 +27,20 @@
 
 ## 2.4 Lo que nunca se escribe
 
-- «Iris» con mayúscula en un texto corrido, ni «IRIS».
+- «iris» en minúscula en un texto corrido, ni «IRIS».
 - «Iris Agents» en el logotipo, o con mayúsculas donde no es el nombre formal de la empresa.
-- Un sufijo: «iris AI», «iris agents AI», «iris.ai», «iris bot».
+- Un sufijo: «Iris AI», «iris agents AI», «iris.ai», «Iris bot».
 - Un apodo o una categoría en lugar del nombre: «el bot», «el copiloto», «el asistente», «el primer
   empleado de IA», «tu piloto automático».
-- Una sub-marca por área: «iris Preguntas», «iris Reclamos», «iris Promos». Lo que hace iris se
+- Una sub-marca por área: «Iris Preguntas», «Iris Reclamos», «Iris Promos». Lo que hace Iris se
   cuenta con verbos, no con módulos con nombre propio.
 - Mercado Libre, ni ninguna de sus palabras, en el nombre de la app, de un módulo o de una cuenta:
-  ni «mercado», «libre», «pago», «envíos» o «crédito». «iris Envíos» no va. El usuario de una red
+  ni «mercado», «libre», «pago», «envíos» o «crédito». «Iris Envíos» no va. El usuario de una red
   tampoco lleva Mercado Libre.
 
 ## 2.5 Los agentes
 
-Adentro de iris trabajan tres agentes con memoria, y se llaman sólo así:
+Adentro de Iris trabajan tres agentes con memoria, y se llaman sólo así:
 
 | Agente | De qué se ocupa |
 |---|---|
@@ -58,7 +58,7 @@ sin ícono ni color propio:
 > Cliente · contestó una pregunta
 
 **En lo público** (landing, banner, redes, OG) los agentes no se nombran: quien ve la pieza todavía
-no usó la app, y para él hay una sola cosa, iris. Cada fila dice qué logró iris, sin el prefijo del
+no usó la app, y para él hay una sola cosa, Iris. Cada fila dice qué logró Iris, sin el prefijo del
 agente:
 
 | Sí | No |
@@ -67,7 +67,7 @@ agente:
 | Resolvió 3 reclamos | El agente de reclamos resolvió 3 casos |
 | Generó 3 ventas adicionales | Vendedor · generó ventas |
 | Adhirió a una promoción | Nuestro robot de promos adhirió a una promoción |
-| Mejoró la reputación | iris Reputación mejoró tu cuenta |
+| Mejoró la reputación | Iris Reputación mejoró tu cuenta |
 
 Los agentes tampoco aparecen nunca en un claim ni en un titular.
 

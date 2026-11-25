@@ -119,7 +119,7 @@ achica el ritmo, no el contenido.
 - **Se animan** `transform`, `opacity` y colores. **Nunca** `transition: all`, `filter` ni el blur
   del vidrio.
 - **Sin rebotes** ni resortes.
-- **El ◐ de «iris trabajando»** late suave en opacidad dos veces al entrar al estado (1,2 s cada
+- **El ◐ de «Iris trabajando»** late suave en opacidad dos veces al entrar al estado (1,2 s cada
   latido, hasta 0,45 y de vuelta) y queda quieto. Son 2,4 s, debajo de los 5 s que WCAG permite sin
   control para pausar. Nunca gira.
 - **Con `prefers-reduced-motion`** todo queda quieto y visible.
@@ -127,7 +127,7 @@ achica el ritmo, no el contenido.
 ### Movimiento en piezas de video
 
 Un reel cuenta una conversación en el tiempo, sobre el vidrio del capítulo 15. Lo que se anima es
-el trabajo de iris, nunca un adorno.
+el trabajo de Iris, nunca un adorno.
 
 - **La secuencia** es siempre la misma, una entrada por tiempo: la pregunta que se tipea → la línea
   «tool · estado» con el ◐ de trabajando → la respuesta, con la cifra → el OK, con el ● y su
@@ -165,7 +165,7 @@ pasa.
 ### En las piezas
 
 En una pieza de redes el vidrio no flota sobre nada que se mueva: es el material de la pieza. Lo
-que se ve a través es la luz de la marca, y es lo que distingue a una pieza de iris en un feed lleno
+que se ve a través es la luz de la marca, y es lo que distingue a una pieza de Iris en un feed lleno
 de fotos y de placas planas. Por eso una pieza quieta puede llevarlo, cuando una OG de la app no.
 Vale lo mismo para la landing. Es la clase `.glass-marketing` de `css/glass.css`, la única hoja del
 material; la forma de cada pieza la pone su propia hoja, y sus reglas están en el capítulo 15.

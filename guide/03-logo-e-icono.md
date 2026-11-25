@@ -131,20 +131,20 @@ sobre el blanco de día. Nunca sobre la luz sin un vidrio encima.
 - Una raya o un subrayado debajo del logotipo, en cualquier color, o cualquier trazo de adorno.
 - Rotar, inclinar más, estirar, comprimir o cambiar las proporciones. Separar el punto de la i.
 - Esquinas redondeadas horneadas en el archivo del ícono, o esquinas con transparencia.
-- Juegos con el ojo o con el iris del ojo: pupilas, círculos concéntricos, la i o la palabra como un
-  ojo. La frase «iris ve todo» se puede usar como texto; lo que no va es dibujar el ojo.
+- Juegos con el ojo o con el Iris del ojo: pupilas, círculos concéntricos, la i o la palabra como un
+  ojo. La frase «Iris ve todo» se puede usar como texto; lo que no va es dibujar el ojo.
 
 **Tipografía**
 - Playfair, la DM Serif Display recta, Plex o cualquier otra fuente; una itálica o un bold falsos.
 - Tipear el logo: el ícono, el logotipo o el lockup. Tampoco en una plantilla, un banner, una portada
   o una mesa de trabajo de Claude Design: va el SVG (3.10).
 - «Iris», «IRIS» o «Iris Agents» en el logotipo, o un sufijo: «AI», «.ai».
-- El logotipo como palabra adentro de una oración: en un texto se escribe «iris», en la tipografía
+- El logotipo como palabra adentro de una oración: en un texto se escribe «Iris», en la tipografía
   del texto.
 
 **Compañía**
 - Mascotas, robots, cerebros, destellos o emojis al lado de la marca.
-- La marca de otro (Mercado Libre, Claude) más grande que la de iris, pegada a ella o armando un
+- La marca de otro (Mercado Libre, Claude) más grande que la de Iris, pegada a ella o armando un
   co-branding.
 - «Partner», «oficial», «certificado», «aliado» o «powered by» junto al logo.
 - Un claim rechazado al lado: «el primer empleado de IA», «piloto automático», «bot» o un

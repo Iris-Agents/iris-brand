@@ -1,8 +1,8 @@
-# 10 · iris adentro de Claude
+# 10 · Iris adentro de Claude
 
 Es la superficie más vista de la marca, y casi no tiene imagen: es texto. Cuando alguien conecta
-su cuenta a Claude, lo que construye la impresión de iris son los nombres de las tools, sus
-descripciones, sus errores y las respuestas que salen de ellas. Este capítulo es la voz de iris en
+su cuenta a Claude, lo que construye la impresión de Iris son los nombres de las tools, sus
+descripciones, sus errores y las respuestas que salen de ellas. Este capítulo es la voz de Iris en
 ese lugar.
 
 Este repo es público. Acá van los principios; la gramática completa de nombres y las reglas de
@@ -31,8 +31,8 @@ persona: la interfaz y la instrucción de en qué idioma contestar.
 - **El sufijo es un contrato.** Una vista de una entidad, un listado, una agregación a números, el
   contexto alrededor de una entidad y el veredicto de un dominio llevan cada uno su sufijo, y ese
   sufijo significa lo mismo en todas las tools.
-- **El prefijo declara la fuente.** Una tool que lee lo que iris ya guardó lleva un prefijo
-  distinto de una que va al canal en vivo, y las tools propias de iris llevan `iris_`. Un nombre
+- **El prefijo declara la fuente.** Una tool que lee lo que Iris ya guardó lleva un prefijo
+  distinto de una que va al canal en vivo, y las tools propias de Iris llevan `iris_`. Un nombre
   pelado nunca promete una fuente que no es.
 - **Un sustantivo por una necesidad, una tool.** Sin duplicados por escala: la que trae muchas
   también trae una.
@@ -117,7 +117,7 @@ Lo que lee el modelo de un cliente lo lee el modelo de todos.
 
 ## 10.6 Respuestas
 
-Las respuestas las escribe el modelo; lo que iris controla es lo que le devuelve y cómo se lo pide.
+Las respuestas las escribe el modelo; lo que Iris controla es lo que le devuelve y cómo se lo pide.
 
 - **Hechos con fuente.** Cada cifra sale de una lectura, con su hora. Si una pasada no leyó algo,
   lo devuelve como no leído, nunca como cero. «No lo leí» no es «no tiene».
@@ -138,10 +138,10 @@ Las respuestas las escribe el modelo; lo que iris controla es lo que le devuelve
 
 - **El ícono**, full-bleed, probado a 16, 24 y 32 px sobre claro y sobre oscuro (capítulo 11). Si
   el directorio redondea, la máscara la pone él.
-- **El nombre es «iris».** Nunca «iris for Mercado Libre», «iris AI» ni «iris for Claude».
-- **Una línea sin superlativos**, que dice qué hace y con qué permiso. En inglés: «iris answers
+- **El nombre es «Iris».** Nunca «Iris for Mercado Libre», «Iris AI» ni «Iris for Claude».
+- **Una línea sin superlativos**, que dice qué hace y con qué permiso. En inglés: «Iris answers
   buyers and manages a Mercado Libre seller account, within the permissions the owner sets.» En
-  castellano: «iris atiende a tus clientes y maneja tu cuenta de Mercado Libre, con los permisos
+  castellano: «Iris atiende a tus clientes y maneja tu cuenta de Mercado Libre, con los permisos
   que vos le das.»
 - **El logo de Claude**, sólo como apoyo (capítulo 12, 12.5). En texto,
   «funciona en Claude» o «conectá tu cuenta a Claude».

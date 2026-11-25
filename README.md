@@ -1,8 +1,8 @@
-<img src="logo/icon.svg" width="64" height="64" alt="iris">
+<img src="logo/icon.svg" width="64" height="64" alt="Iris">
 
 # iris-brand
 
-El sistema de marca de iris: los design tokens, el CSS que sale de ellos, las fuentes, el logo, el
+El sistema de marca de Iris: los design tokens, el CSS que sale de ellos, las fuentes, el logo, el
 manual y las piezas. Es la única fuente: si un valor no está en los tokens, no existe; si cambia,
 cambia acá y cada app lo toma cuando quiere. Este repo no modifica ninguna app.
 
@@ -30,8 +30,8 @@ Una persona o un agente, con plantilla o sin ella.
 
 | Si vas a… | Está en |
 |---|---|
-| Saber qué es iris y cuál es su alma | [01 · Esencia](guide/01-esencia.md) |
-| Escribir un texto que sale de iris | [09 · Voz y tono](guide/09-voz-y-tono.md), [02 · Nombre](guide/02-nombre.md) y [12 · Mercado Libre](guide/12-mercado-libre.md) |
+| Saber qué es Iris y cuál es su alma | [01 · Esencia](guide/01-esencia.md) |
+| Escribir un texto que sale de Iris | [09 · Voz y tono](guide/09-voz-y-tono.md), [02 · Nombre](guide/02-nombre.md) y [12 · Mercado Libre](guide/12-mercado-libre.md) |
 | Diseñar en Claude Design, Figma u otra herramienta | [00 · Cómo se usa](guide/00-como-se-usa.md), 0.5 |
 | Usar la marca en una app o en la landing | [14 · Recursos](guide/14-recursos.md): instalar, importar y el markup en 14.2; actualizar en 14.3 |
 | Cambiar un token o la marca, o regenerar las piezas | [14 · Recursos](guide/14-recursos.md), 14.4 a 14.6; quién aprueba, en 00 (0.7) |
@@ -58,5 +58,5 @@ Una persona o un agente, con plantilla o sin ella.
 - **Las fuentes** (`fonts/`): SIL Open Font License 1.1, cada una con su archivo
   (`fonts/OFL-DMSerifDisplay.txt` y `fonts/OFL-IBMPlex.txt`).
 - **El nombre, el logo y el ícono** (`logo/`): son marca de Iris Agents. La licencia MIT no los
-  cubre: no se usan para otra cosa que iris, ni de una forma que sugiera respaldo o relación con
-  iris.
+  cubre: no se usan para otra cosa que Iris, ni de una forma que sugiera respaldo o relación con
+  Iris.

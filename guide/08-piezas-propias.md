@@ -1,13 +1,13 @@
 # 08 · Piezas propias
 
 Un negro, un blanco, una sans y una serif itálica son la plantilla de las landings de IA de estos
-años. Lo que no tiene nadie es lo que hace iris, y por eso esas piezas son la imagen de la marca:
+años. Lo que no tiene nadie es lo que hace Iris, y por eso esas piezas son la imagen de la marca:
 el centro de la landing, el motivo de las OG, el corazón del banner y de los posts. No son un
 adorno: muestran el producto, que es la forma más directa de «hechos, no adjetivos».
 
 Son ocho: el glifo de estado, el feed «Hoy en tu cuenta», la tarjeta de aprobación, la línea
 «tool · estado», la grilla segmentada, el error con lo destructivo, la censura con chip y el
-intercambio, que es la conversación con iris como pieza (8.9).
+intercambio, que es la conversación con Iris como pieza (8.9).
 
 Los valores salen de los tokens: el capítulo 04 para color, el 05 para tipografía y el 06 para
 forma. Este capítulo dice cómo se arma cada pieza y qué no se le cambia. La portada de Facebook y
@@ -30,7 +30,7 @@ forma: nunca la reemplaza.
 |---|---|---|---|---|
 | ● lleno | te toca | `status.attention` | #F7AC4D · #AD721C | El dueño tiene que decidir. Es el único ● del set. |
 | ✕ | falló | `status.failed` | #E66E68 · #BC3732 | Algo no se pudo hacer. |
-| ◐ medio círculo | iris trabajando | `status.working` | #50A064 · #266739 | Algo está en curso ahora. |
+| ◐ medio círculo | Iris trabajando | `status.working` | #50A064 · #266739 | Algo está en curso ahora. |
 | ○ hueco | esperando o sin declarar | `status.idle` | #EDEDED · #4D4D4D | Espera a un tercero (un comprador, el canal) o nadie lo configuró. |
 | ✓ | resuelto | `status.done` | #9A9A9A · #676767 | Terminó. Va en silencio: es el gris de los datos sueltos. |
 
@@ -71,13 +71,13 @@ ningún estado lo necesita.
 
 ## 8.2 El feed «Hoy en tu cuenta»
 
-Es la lista de lo que pasó en la cuenta hoy. Lo que necesita al dueño va arriba; lo que iris
+Es la lista de lo que pasó en la cuenta hoy. Lo que necesita al dueño va arriba; lo que Iris
 resolvió va abajo y en silencio.
 
 **Construcción.**
 - Panel en `bg.surface` con `border.subtle` y `radius.panel`.
 - Arriba, el eyebrow «Hoy en tu cuenta». En el HTML se escribe en minúscula normal y el CSS lo pasa
-  a mayúsculas; por eso el eyebrow nunca lleva «iris» (saldría «IRIS»).
+  a mayúsculas; por eso el eyebrow nunca lleva «Iris» (saldría «IRIS»).
 - Cada fila: glifo · acción · dato a la derecha, separadas por `border.subtle`.
 - La acción es verbo + objeto. El verbo va en `text.secondary` y el objeto en `text.primary` 500:
   «Contestó **40 preguntas**», «Reponer **Mochila urbana 22 L**».
@@ -110,7 +110,7 @@ HOY EN TU CUENTA
 - **En la app** la fila puede llevar el nombre del agente como etiqueta gris antes de un punto
   medio: «Producto · recuperó el Buy Box». Sin ícono ni color propio, y sólo Cliente, Producto o
   Vendedor.
-- **En lo público** (banner, redes, landing, OG) la fila dice qué logró iris, sin el nombre del
+- **En lo público** (banner, redes, landing, OG) la fila dice qué logró Iris, sin el nombre del
   agente: quien ve la pieza todavía no usó la app. Los cinco resultados de referencia son
   «Contestó 40 preguntas», «Resolvió 3 reclamos», «Generó 3 ventas adicionales», «Adhirió a una
   promoción» y «Mejoró la reputación».
@@ -128,7 +128,7 @@ HOY EN TU CUENTA
 
 ## 8.3 La tarjeta de aprobación
 
-Es lo que iris quiere hacer y todavía no hizo. Es la pieza que mejor dice la promesa: trabaja
+Es lo que Iris quiere hacer y todavía no hizo. Es la pieza que mejor dice la promesa: trabaja
 solo donde vos lo dejás; si no decidiste, te espera.
 
 **Construcción.**
@@ -168,7 +168,7 @@ con ella un aviso, que no propone nada (capítulo 11, 11.14).
 
 ## 8.4 La línea «tool · estado»
 
-Es el trabajo de iris a la vista, plegado en una línea. Muestra qué se llamó y cómo terminó; la
+Es el trabajo de Iris a la vista, plegado en una línea. Muestra qué se llamó y cómo terminó; la
 entrada y la salida quedan a un clic.
 
 - Glifo de estado + `nombre_de_la_tool · estado`, en la mono de 12 px y `text.tertiary`. Si
@@ -180,7 +180,7 @@ entrada y la salida quedan a un clic.
 - Al abrirla, los bloques se rotulan «Entrada», «Salida» o «Error».
 
 En una pieza (una OG, un video, un post) la línea puede llevar la hora:
-`items_price_bulk_update · listo · 10:40`. Es la prueba de que iris trabaja con herramientas
+`items_price_bulk_update · listo · 10:40`. Es la prueba de que Iris trabaja con herramientas
 reales, no una animación. En una pieza de redes va en la mono, al tamaño y en el color del capítulo
 15 (15.6): la mono de 12 px es la de la app.
 
@@ -247,7 +247,7 @@ La pieza para un usuario real que firmó su consentimiento (las condiciones, en 
 
 ## 8.9 El intercambio
 
-La conversación con iris, como pieza: el dueño pregunta, iris lee la cuenta y contesta con una
+La conversación con Iris, como pieza: el dueño pregunta, Iris lee la cuenta y contesta con una
 cifra, y lo que cambia algo espera el OK. Muestra, sin explicarlo, que del otro lado hay una IA que
 trabaja sobre tu cuenta.
 
@@ -257,7 +257,7 @@ trabaja sobre tu cuenta.
    burbuja si ya lo envió. Cómo se dibuja cada una, en el capítulo 15 (15.7); cómo se escribe, en el
    09 (9.11).
 2. **La línea «tool · estado»** (8.4), con la que empieza la respuesta. Dice «esto lo contestó
-   iris, leyendo tu cuenta». Los nombres de las tools son los reales, y se verifican contra las que
+   Iris, leyendo tu cuenta». Los nombres de las tools son los reales, y se verifican contra las que
    existen el día que se publica.
 3. **La cifra grande.** La respuesta, en la sans con cifras tabulares y `text.primary`: es lo más
    grande de la pieza. Al lado, su unidad: «**6.100** por venta.». Debajo, si hace falta, dos o tres
@@ -275,7 +275,7 @@ Tu mínimo                             5.000
 ```
 
 **Reglas.**
-- **La respuesta de iris va sin globo** y en la sans, nunca en la firma: la firma no lleva números
+- **La respuesta de Iris va sin globo** y en la sans, nunca en la firma: la firma no lleva números
   y queda para el titular.
 - **Sin titular.** El titular nunca comparte la imagen con la pregunta y la cifra: si el post lleva
   titular, va en otra lámina, y el reel lo lleva en su cuadro de cierre.

@@ -1,6 +1,6 @@
 # Fuentes
 
-Las tres familias de iris, autoalojadas en WOFF2, en los subconjuntos latin y latin-ext. Las
+Las tres familias de Iris, autoalojadas en WOFF2, en los subconjuntos latin y latin-ext. Las
 declara `css/fonts.css`; ninguna app las baja de un CDN. IBM Plex Sans 600 y 700 van sólo en redes
 y en la landing (titulares y cifras, capítulo 15); la app usa 400 y 500.
 

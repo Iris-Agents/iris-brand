@@ -207,7 +207,7 @@ glifo más una leyenda.
 | Glifo | Estado | Token | Oscuro | Claro | Qué significa |
 |---|---|---|---|---|---|
 | ● | **Te toca** | `status.attention` | #F7AC4D | #AD721C | El dueño tiene que decidir. Es el único ● del set. |
-| ◐ | **iris trabajando** | `status.working` | #50A064 | #266739 | iris lo está haciendo ahora. El verde es movimiento. |
+| ◐ | **Iris trabajando** | `status.working` | #50A064 | #266739 | Iris lo está haciendo ahora. El verde es movimiento. |
 | ✕ | **Falló** | `status.failed` | #E66E68 | #BC3732 | Una acción que no se pudo hacer. |
 | ✓ | **Resuelto** | `status.done` = `text.tertiary` | #9A9A9A | #676767 | Hecho. Va en silencio. |
 | ○ | **Esperando o sin declarar** | `status.idle` | #EDEDED | #4D4D4D | Espera a un tercero (un comprador, Mercado Libre) o nadie lo configuró. |
@@ -219,7 +219,7 @@ El SVG de cada glifo, con `viewBox` de 10 y el color por `currentColor`, está e
 
 - **Te toca (●).** Va arriba de todo, agrupado: con el CTA, es lo único que grita. En el feed lleva
   la píldora «Espera tu OK». No se usa para llamar la atención si no hay una decisión pendiente.
-- **iris trabajando (◐).** Contorno de radio 4 con trazo de 1,5 y la mitad derecha llena, todo en
+- **Iris trabajando (◐).** Contorno de radio 4 con trazo de 1,5 y la mitad derecha llena, todo en
   verde. A la derecha de la fila va «en curso». En lo animado late suave en opacidad dos veces al
   entrar al estado y queda quieto (capítulo 06); nunca gira. En una pieza quieta, no se mueve. El
   verde nunca quiere decir «bien», «éxito» ni «crecimiento», y el ◐ no es un «cargando» genérico.
@@ -306,7 +306,7 @@ raised) y el borde, un paso. En claro todo es el mismo blanco y el nivel lo dice
 
 ## 4.9 Los dos colores de la marca: el petróleo y el ámbar
 
-iris es blanco y negro, con dos colores. **El petróleo es el color secundario: el de los detalles.
+Iris es blanco y negro, con dos colores. **El petróleo es el color secundario: el de los detalles.
 El ámbar es la excepción: aparece sólo con un ● a la vista.** El ámbar y la luz los decidió el
 encargado de contenido para redes el 2026-10-13 y pasaron a toda la marca el 2026-10-15. El
 petróleo como color secundario lo decidió Franco el 2026-10-16 (capítulo 00, 0.7): se puede usar
@@ -341,7 +341,7 @@ cuerpo, un titular entero) ni el logo.
 | **Ámbar** | Lo que te toca: una decisión, una aprobación, un OK. Es el color del ● de `status.attention`. | `backlight.attention` | `text.primary`: la firma no se pinta de ámbar |
 
 - **Una luz y una frase por pantalla o pieza.** La luz y la frase van en petróleo: el ingreso,
-  el estado vacío o una portada son de iris aunque iris no esté haciendo nada. El ámbar entra sólo
+  el estado vacío o una portada son de Iris aunque Iris no esté haciendo nada. El ámbar entra sólo
   donde se ve el ● de «te toca», y entonces reemplaza al petróleo en la luz y la frase pasa a
   `text.primary`. Los detalles en petróleo, si la pieza los lleva, no cambian: son detalles, no el
   tema.
@@ -413,7 +413,7 @@ Se probaron y no van (2026-10-10):
 - **El cartón**: ni de sello, ni como textura de cinta, ni como token.
 - **El fondo petróleo** de una pieza entera: el petróleo va en los detalles, la luz y la frase,
   nunca de fondo plano.
-- **El petróleo sólo en los íconos de lo que hace iris**, con el resto neutros, y **la pill del
+- **El petróleo sólo en los íconos de lo que hace Iris**, con el resto neutros, y **la pill del
   descuento con fondo petróleo** (2026-10-16): unos íconos con color y otros sin él no era
   coherente, y el fondo de color quedaba feo en el descuento.
 - **Todos los íconos en petróleo, por regla** (2026-10-16): era demasiado limitado. El petróleo se

@@ -1,6 +1,6 @@
 # Logo
 
-El logo de iris en vectores y sus exportes. Todo está en contornos: ningún archivo depende de una
+El logo de Iris en vectores y sus exportes. Todo está en contornos: ningún archivo depende de una
 fuente instalada. El dibujo sale de DM Serif Display itálica (SIL OFL 1.1).
 
 Los SVG son la fuente de verdad. El logo nunca se tipea: si hay SVG, se usa el SVG. Donde no se

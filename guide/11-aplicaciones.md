@@ -1,6 +1,6 @@
 # 11 · Aplicaciones
 
-Cómo se arma cada pieza que sale de iris. Todas usan lo mismo: el negro de marca, el ícono o el
+Cómo se arma cada pieza que sale de Iris. Todas usan lo mismo: el negro de marca, el ícono o el
 lockup, el titular de dos líneas con la frase y las piezas propias del capítulo 08. Lo que cambia
 es el tamaño y lo que la plataforma tapa. Los posts, carruseles, stories y reels siguen el capítulo
 15.
@@ -14,13 +14,13 @@ Reglas que valen para todas:
   bloque detrás (capítulo 05, 5.3). Sólo los posts de LinkedIn van sin cursiva (5.3). El sello que
   llevaban estas piezas salió el 2026-10-15; el titular de la landing y sus OG todavía lo usan hasta
   que se rehagan (capítulo 04, 4.9).
-- **En lo público, el resultado.** Las filas dicen qué logró iris, sin el nombre del agente
+- **En lo público, el resultado.** Las filas dicen qué logró Iris, sin el nombre del agente
   (capítulo 09).
 - **Las cifras de una pieza son de ejemplo**, y se marcan: «Datos de ejemplo.» en la pieza cuando
   tiene lugar para una nota (en `text.tertiary`: capítulo 04, 4.5), y siempre en el HTML. Un dato
   real de un cliente no va nunca, salvo en un testimonio con consentimiento escrito (9.10).
-- **Mercado Libre se nombra como un hecho**, chico y en texto, nunca en un titular, en pauta ni con
-  sus colores; su logo, sólo como apoyo. En una pieza orgánica de redes puede ir arriba, en la línea de contexto, en
+- **Mercado Libre se nombra como un hecho**, chico y en texto, también en un anuncio; nunca en un titular
+  ni con sus colores; su logo, sólo como apoyo. En una pieza orgánica de redes puede ir arriba, en la línea de contexto, en
   `text.primary`; en los banners y las portadas de LinkedIn y Facebook, no (capítulo 12, 12.1).
 
 ---
@@ -157,8 +157,8 @@ Hoy no hay un canal de email de producto; cuando exista:
 
 - Fondo claro, porque los clientes de correo invierten o ignoran el oscuro. El ícono conserva su
   cuadrado negro.
-- El texto primero. El nombre va escrito («iris»); el ícono, si va, es una imagen con
-  `alt="iris"`, porque muchos clientes bloquean las imágenes.
+- El texto primero. El nombre va escrito («Iris»); el ícono, si va, es una imagen con
+  `alt="Iris"`, porque muchos clientes bloquean las imágenes.
 - Un solo CTA de tinta, que dice qué pasa al tocarlo.
 - La firma de mail de una persona lleva el lockup (ícono y «iris agents»), como imagen al doble de
   resolución.
@@ -168,7 +168,7 @@ Hoy no hay un canal de email de producto; cuando exista:
 Lo que se le muestra a Mercado Libre (el listado de la app en su panel de developers, una
 postulación a su programa de partners, una demo):
 
-- La app se llama **«iris»**, nunca «iris para Mercado Libre». El ícono es el de este manual: la
+- La app se llama **«Iris»**, nunca «Iris para Mercado Libre». El ícono es el de este manual: la
   versión violeta que sigue cargada en el panel de developers se reemplaza.
 - Se muestra el producto: casos y resultados, cada número con su caso y su contexto. No se muestra
   cómo está hecho por dentro.
@@ -236,10 +236,10 @@ renderiza y se revisa la pieza terminada: `pieces/redes/plantillas.md`, seccione
 - **Aire parejo.** Los bloques que van juntos van a la misma distancia. Lo que sobra se junta en un
   solo vacío a propósito (el `.aire` del vidrio), y no en huecos sueltos. Los bloques de texto se
   separan con aire, no con un fondo: `bg.raised` es el nivel de la tarjeta de aprobación.
-- **Movimiento donde hay trabajo.** En un reel se mueve lo que hace iris: el tipeo, la tool, la
+- **Movimiento donde hay trabajo.** En un reel se mueve lo que hace Iris: el tipeo, la tool, la
   cifra que llega. Nada se anima de adorno (capítulo 06, 6.7).
 
-**Lo que sale por costumbre y en iris no va.** Son reflejos de un modelo que diseña, y cada uno
+**Lo que sale por costumbre y en Iris no va.** Son reflejos de un modelo que diseña, y cada uno
 tiene su reemplazo:
 - palabras en itálica para acentuar un titular: la itálica es sólo la firma, en la frase
   (capítulo 05, 5.2), y lo que remarca un titular es su segunda línea (capítulo 09, 9.8);
@@ -252,13 +252,14 @@ tiene su reemplazo:
 - botones en píldora en la app: ahí los controles son de radio chico (`radius.control`). En las
   piezas de vidrio los botones y los estados sí van en píldora (capítulo 15).
 
-**Los avisos.** Cuando iris dice algo y no hace nada («se te va a quedar sin stock»), se cuenta con
-el mensaje y la respuesta de iris (capítulo 15, 15.7), sin el OK, o con una fila del feed. La
-tarjeta de aprobación es sólo para una acción que iris hace con el OK: un aviso vestido de
-propuesta muestra un cambio que iris no va a hacer.
+**Los avisos.** Cuando Iris dice algo y no hace nada («se te va a quedar sin stock»), se cuenta con
+el mensaje y la respuesta de Iris (capítulo 15, 15.7), sin el OK, o con una fila del feed. La
+tarjeta de aprobación es sólo para una acción que Iris hace con el OK: un aviso vestido de
+propuesta muestra un cambio que Iris no va a hacer.
 
 **Ante la duda**, va la opción con más vida que respete este manual: lo que no está prohibido, se
 puede. Sólo tres cosas no salen sin una persona: un testimonio sin consentimiento escrito, un dato
 real de un cliente y una foto con personas reales (capítulo 09, 9.10). En una pieza no aparecen
-personas, salvo dos: la vocera, generada con IA y declarada (capítulo 15,
-15.9), y, en un post corporativo de LinkedIn, una persona real del equipo que lo autorizó (15.8).
+personas, salvo tres: la vocera, generada con IA y declarada (capítulo 15, 15.9); una persona real
+que lo autorizó por escrito, como quien hizo Iris o un cliente en su testimonio (capítulo 09, 9.10);
+y, en un post corporativo de LinkedIn, una persona real del equipo que lo autorizó (15.8).
