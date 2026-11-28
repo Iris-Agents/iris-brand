@@ -245,9 +245,16 @@ El SVG de cada glifo, con `viewBox` de 10 y el color por `currentColor`, está e
 - La luz ámbar (`backlight.attention`, 4.9) no es un estado: acompaña al ● de «te toca» en la
   pantalla o la pieza, y nunca lo reemplaza.
 - Ningún otro elemento se dibuja como un punto lleno, un círculo hueco o un medio círculo, ni
-  siquiera en otro color. La excepción son los pictogramas de las historias destacadas
-  (`pieces/redes/instagram/destacadas/`): dibujos de trazo en blanco, sin texto ni estados, donde un
-  punto, un círculo o una ✓ es parte del dibujo, también como viñeta.
+  siquiera en otro color. Las excepciones son dos:
+  - los pictogramas de las historias destacadas (`pieces/redes/instagram/destacadas/`): dibujos de
+    trazo en blanco, sin texto ni estados, donde un punto, un círculo o una ✓ es parte del dibujo,
+    también como viñeta;
+  - **las marcas de una línea de pasos** (la tarjeta de la configuración del welcome, capítulo 06,
+    6.8): el paso hecho es un círculo de tinta con su tilde, el que está en curso un anillo con un
+    punto, el pendiente un anillo vacío, y un subpaso un punto chico. Van de 18 px, unidas por su
+    riel, con el nombre del paso al lado y en los tokens de texto (`text.primary` y
+    `text.secondary`), nunca en el color de un estado. Dicen en qué paso de un recorrido va la
+    persona, no el estado de una cosa: no van en una lista de cosas ni llevan leyenda.
 - **Un control con ícono no es un glifo.** El botón de enviar de las piezas de redes es un círculo
   lleno con su flecha, y «Aprobar» y «Rechazar con motivo» llevan el ✓ y la ✕ de lucide: se leen
   como controles porque tienen forma de botón y su ícono o su palabra, y nunca van en el color de un

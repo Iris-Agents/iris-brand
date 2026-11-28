@@ -25,6 +25,10 @@ que se separan por luz y borde, y movimiento corto que frena suave.
   bordes y los separadores van a 2 px, y los de una pieza propia crecen con ella (capítulo 08).
 - **La regla de la fila activa** es de 2 px (`border.width.rule`), en inset y en `text.primary`, junto
   con `bg.selected`. Es de las listas; nunca es un adorno de card ni un filete de color al costado.
+- **Un grupo dentro de un formulario** va en un recuadro de 1 px en `border.subtle`, con
+  `radius.card` y sin relleno: la aceptación con su aclaración, la lista de invitaciones, la ficha de
+  una cuenta. No es un bloque (el bloque de la landing es una tarjeta en `bg.surface`, sin borde): es
+  lo que el formulario muestra junto. Adentro, las filas se separan con una línea en el mismo tono.
 - **El foco** es un outline de 2 px a 2 px de distancia (`border.focus.width`,
   `border.focus.offset`), en `focus`: la tinta. Se ve siempre que se navega con teclado.
 
@@ -37,6 +41,7 @@ que se separan por luz y borde, y movimiento corto que frena suave.
 | 2 | Popover, menú, diálogo, ⌘K | `bg.raised` + `border.default` |
 | 3 | Diálogo modal | Nivel 2 + `backdrop` detrás |
 | Flotante | La barra de la landing, ⌘K, popovers, la aprobación cuando flota | Vidrio ahumado (abajo). Sin soporte, vuelve al nivel 2. |
+| Sobre una foto | La tarjeta de la configuración en el welcome | `.glass-photo` (6.8). Sin soporte, el mismo tinte. |
 
 En oscuro cada nivel sube un escalón de luz; en claro todo es el mismo blanco y el nivel lo dice el
 borde. Sobre negro una sombra no contrasta, y un borde liso es más fiel al minimalismo: no hay
