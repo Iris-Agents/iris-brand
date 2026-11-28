@@ -46,6 +46,7 @@ Una persona o un agente, con plantilla o sin ella.
 | [`dist/`](dist/) | Generado y commiteado: `tokens.css`, las variables `--iris-*` de los dos modos. No se edita a mano. |
 | [`fonts/`](fonts/) | Los WOFF2 de DM Serif Display itálica, IBM Plex Sans 400 y 500 (y 600 y 700, para redes y la landing) e IBM Plex Mono 400, con sus licencias OFL. Procedencia y sumas en `fonts/README.md`. |
 | [`logo/`](logo/) | El ícono, el logotipo y el lockup en SVG (contornos, sin fuentes), más el favicon y los PNG, también para lo que no lee SVG (`logo/png/`). Qué va dónde: `logo/README.md`. |
+| [`photos/`](photos/) | Las fotos de fondo de la marca, cada una en AVIF y JPEG: Iris (claro) y Grafito (oscuro). De dónde salen, cómo se usan y qué va encima: `photos/README.md`. |
 | [`guide/`](guide/README.md) | El manual, en 16 capítulos, con su índice en `guide/README.md`. |
 | [`pieces/`](pieces/) | Las piezas terminadas, en HTML con su PNG. En `pieces/redes/`, la foto de perfil, la portada de Facebook, las destacadas de Instagram y las plantillas de posts, con su especificación (`plantillas.md`) y la guía de medidas de cada formato (`_base/formatos.json`); en `pieces/linkedin/`, el banner del perfil y la portada y el logo de la página de empresa. |
 | [`scripts/`](scripts/) | `terrazzo.mjs`: el parseo de `tz build`, en memoria, con el que el test compara `dist/tokens.css`. La config de Terrazzo es `terrazzo.config.mjs`, en la raíz. |
@@ -57,6 +58,7 @@ Una persona o un agente, con plantilla o sin ella.
 - **El código y los tokens:** MIT ([`LICENSE`](LICENSE)).
 - **Las fuentes** (`fonts/`): SIL Open Font License 1.1, cada una con su archivo
   (`fonts/OFL-DMSerifDisplay.txt` y `fonts/OFL-IBMPlex.txt`).
+- **Las fotos** (`photos/`): son de Iris Agents. La licencia MIT no las cubre.
 - **El nombre, el logo y el ícono** (`logo/`): son marca de Iris Agents. La licencia MIT no los
   cubre: no se usan para otra cosa que Iris, ni de una forma que sugiera respaldo o relación con
   Iris.

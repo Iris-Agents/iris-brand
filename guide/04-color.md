@@ -280,7 +280,8 @@ raised) y el borde, un paso. En claro todo es el mismo blanco y el nivel lo dice
 ## 4.8 Prohibido
 
 - Cualquier violeta, en ningún tono (el viejo #4C1D95, sus filetes y su raya), tampoco en el cursor
-  de una pieza: el cursor va en tinta.
+  de una pieza: el cursor va en tinta. La única excepción son las fotos de la marca (`photos/`), que
+  lo traen en su luz: un violeta de la foto no pasa a la interfaz.
 - El amarillo de Mercado Libre (#FFE600) y parecidos, su azul (#3483FA) y el cian de Mercado Pago
   (#00BCFF), tampoco en redes. El naranja y el marfil de Claude.
 - Un color que no esté en los tokens, o un hex suelto en código.

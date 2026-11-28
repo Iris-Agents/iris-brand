@@ -12,6 +12,7 @@
     "./signature.css": "./css/signature.css",
     "./logo/*": "./logo/*",
     "./fonts/*": "./fonts/*",
+    "./photos/*": "./photos/*",
     "./pieces/*": "./pieces/*"
   },
   "files": [
@@ -19,6 +20,7 @@
     "css",
     "fonts",
     "logo",
+    "photos",
     "pieces",
     "tokens"
   ],

@@ -193,7 +193,9 @@ test, sin red: los esquemas están en `test/schemas/`. Frena cuando:
     fondo o de borde), o la pill del descuento tiene fondo o borde propios; o una pieza de `pieces/`
     nombra una `var(--iris-…)` que `dist/tokens.css` no tiene;
 12. un token o una variable de CSS (en `css/` o `pieces/`) se llama como lo descartado: `piece`,
-    `cardboard` o cartón (capítulo 04, 4.9).
+    `cardboard` o cartón (capítulo 04, 4.9);
+13. en `photos/` hay algo que no es AVIF ni JPEG, o una foto no viene en los dos formatos o no tiene
+    su fila en `photos/README.md`.
 
 ---
 
