@@ -8,11 +8,13 @@ import { foundation, modes, resolved } from "./lib/tokens.mjs";
 
 const worstBackdrops = ["#ffffff", "#000000"];
 const allowed = {
-	bar: { text: ["text.primary", "text.secondary", "accent"], graphic: ["action.primary", "focus"] },
-	panel: {
+	"glass.bar": { text: ["text.primary", "text.secondary", "accent"], graphic: ["action.primary", "focus"] },
+	"glass.panel": {
 		text: ["text.primary", "text.secondary", "text.tertiary", "text.placeholder", "signature.phrase", "accent", "status.failed", "action.destructive"],
 		graphic: ["border.control", "status.attention", "status.working", "status.done", "status.idle", "focus", "data.series", "data.highlight", "data.comparison", "link.underline", "action.primary"],
 	},
+	// El vidrio sobre una foto: con el peor fondo detrás pasa cualquier foto de la familia, sin medirla.
+	"glass.photo.tint": { text: ["text.primary", "text.secondary"], graphic: ["action.primary", "focus"] },
 };
 
 const colorOf = (mode, path) => resolved[mode].get(`color.${path}`).value;
@@ -42,19 +44,23 @@ describe("los tintes del vidrio", () => {
 			assert.equal(hexOf({ ...colorOf(mode, "glass.panel"), alpha: 1 }), hexOf(colorOf(mode, "bg.raised")));
 			assert.ok(colorOf(mode, "glass.bar").alpha < 1 && colorOf(mode, "glass.panel").alpha < 1);
 		});
+		test(`${mode}: el vidrio sobre una foto es bg.canvas, con alfa`, () => {
+			assert.equal(hexOf({ ...colorOf(mode, "glass.photo.tint"), alpha: 1 }), hexOf(colorOf(mode, "bg.canvas")));
+			assert.ok(colorOf(mode, "glass.photo.tint").alpha < 1);
+		});
 	}
 });
 
 describe("legibilidad del vidrio con el peor fondo detrás", () => {
 	for (const mode of modes) {
-		for (const [level, { text, graphic }] of Object.entries(allowed)) {
-			test(`${mode}: glass.${level}`, (context) => {
+		for (const [tint, { text, graphic }] of Object.entries(allowed)) {
+			test(`${mode}: ${tint}`, (context) => {
 				const failing = [];
 				for (const backdrop of worstBackdrops) {
-					const surface = composite(hexOf(colorOf(mode, `glass.${level}`)), backdrop);
+					const surface = composite(hexOf(colorOf(mode, tint)), backdrop);
 					const ratios = [...text.map((path) => [path, 4.5]), ...graphic.map((path) => [path, 3])].map(([path, minimum]) => ({ path, minimum, ratio: wcag(hexOf(colorOf(mode, path)), surface) }));
 					const worst = ratios.reduce((lowest, item) => (item.ratio / item.minimum < lowest.ratio / lowest.minimum ? item : lowest));
-					context.diagnostic(`${mode} glass.${level} sobre ${backdrop} da ${surface}; el más justo: ${worst.path} ${worst.ratio.toFixed(2)}:1`);
+					context.diagnostic(`${mode} ${tint} sobre ${backdrop} da ${surface}; el más justo: ${worst.path} ${worst.ratio.toFixed(2)}:1`);
 					failing.push(...ratios.filter((item) => item.ratio < item.minimum).map((item) => `${item.path} sobre ${surface}: ${item.ratio.toFixed(2)}:1`));
 				}
 				assert.deepEqual(failing, []);

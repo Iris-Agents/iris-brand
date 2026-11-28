@@ -75,6 +75,10 @@
   --iris-color-glass-marketing-tint: #1111116b;
   /* Tinte del panel que flota (⌘K sin cortina, popover, la aprobación que flota): bg.raised al 94 %. Todo lo que pasa sobre los fondos pasa acá, aun con el peor fondo detrás. */
   --iris-color-glass-panel: #181818f0;
+  /* Borde de 1px del vidrio sobre una foto. En oscuro, blanco al 10 %. Sin línea de luz ni sombra. */
+  --iris-color-glass-photo-rim: #ffffff1a;
+  /* El tinte del vidrio sobre una foto de la marca (.glass-photo): bg.canvas al 76 %. Con blanco puro detrás y sin blur pasan text.primary, text.secondary, el CTA de tinta y el foco: así pasa con cualquier foto de la familia sin medirla (test/glass.test.mjs). */
+  --iris-color-glass-photo-tint: #0a0a09c2;
   /* Borde de 1px del vidrio. En oscuro, blanco al 14 %. */
   --iris-color-glass-rim: #ffffff24;
   /* Línea de luz de 1px, inset, en el borde de arriba. Es luz, no sombra. */
@@ -437,6 +441,10 @@
   --iris-color-glass-marketing-tint: #ffffff80;
   /* Tinte del panel que flota (⌘K sin cortina, popover, la aprobación que flota): bg.raised al 94 %. Todo lo que pasa sobre los fondos pasa acá, aun con el peor fondo detrás. */
   --iris-color-glass-panel: #fafaf9f0;
+  /* Borde de 1px del vidrio sobre una foto. En claro, el negro de marca al 8 %. Sin línea de luz ni sombra. */
+  --iris-color-glass-photo-rim: #0a0a0914;
+  /* El tinte del vidrio sobre una foto de la marca (.glass-photo): bg.canvas al 80 %. Con negro puro detrás y sin blur pasan text.primary, text.secondary, el CTA de tinta y el foco: así pasa con cualquier foto de la familia sin medirla (test/glass.test.mjs). */
+  --iris-color-glass-photo-tint: #fafaf9cc;
   /* Borde de 1px del vidrio. En claro, text.primary al 20 %. */
   --iris-color-glass-rim: #19191933;
   /* Línea de luz de 1px, inset, en el borde de arriba. Es luz, no sombra. */
@@ -544,6 +552,10 @@
     --iris-color-glass-marketing-tint: #ffffff80;
     /* Tinte del panel que flota (⌘K sin cortina, popover, la aprobación que flota): bg.raised al 94 %. Todo lo que pasa sobre los fondos pasa acá, aun con el peor fondo detrás. */
     --iris-color-glass-panel: #fafaf9f0;
+    /* Borde de 1px del vidrio sobre una foto. En claro, el negro de marca al 8 %. Sin línea de luz ni sombra. */
+    --iris-color-glass-photo-rim: #0a0a0914;
+    /* El tinte del vidrio sobre una foto de la marca (.glass-photo): bg.canvas al 80 %. Con negro puro detrás y sin blur pasan text.primary, text.secondary, el CTA de tinta y el foco: así pasa con cualquier foto de la familia sin medirla (test/glass.test.mjs). */
+    --iris-color-glass-photo-tint: #fafaf9cc;
     /* Borde de 1px del vidrio. En claro, text.primary al 20 %. */
     --iris-color-glass-rim: #19191933;
     /* Línea de luz de 1px, inset, en el borde de arriba. Es luz, no sombra. */

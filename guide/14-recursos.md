@@ -164,9 +164,10 @@ test, sin red: los esquemas están en `test/schemas/`. Frena cuando:
    ser −0,01em, o las dos líneas de un titular no comparten tamaño e interlineado;
 6. la firma, como texto, aparece por debajo de 32 px, fuera del peso 400 o fuera de la segunda línea
    de un titular (el logotipo y la i del ícono son dibujos de `logo/`);
-7. un tinte del vidrio deja de ser el neutro que dice su nombre, la barra deja de ser `bg.surface` y
-   el panel `bg.raised` con alfa, o el texto permitido no pasa con blanco o negro puro detrás; en el
-   vidrio de redes y de la landing (`glass.marketing.*`), lo permitido no pasa sobre el vidrio, su
+7. un tinte del vidrio deja de ser el neutro que dice su nombre, la barra deja de ser `bg.surface`, el
+   panel `bg.raised` y el vidrio sobre una foto `bg.canvas` con alfa, o el texto permitido no pasa con
+   blanco o negro puro detrás (en `.glass-photo` también: así pasa con cualquier foto de la familia);
+   en el vidrio de redes y de la landing (`glass.marketing.*`), lo permitido no pasa sobre el vidrio, su
    brillo o su relleno con el fondo o el centro de cada luz detrás, o la reserva sin
    `backdrop-filter` no pasa con todo (sobre una foto no se exige: lo decide el capítulo 15, 15.4);
    o, con transparencia reducida, contraste alto o colores forzados, `.glass-backlight` no se apaga

@@ -157,10 +157,10 @@ sistema.
 
 ### La regla
 
-En la app, el vidrio es la capa que flota sobre contenido que se mueve. Nunca va en el contenido,
-nunca vidrio sobre vidrio y nunca más de dos a la vez. **En la app el contraste lo garantiza el
-tinte, no el blur:** con el peor fondo detrás y aunque el desenfoque no se pinte, el texto permitido
-pasa.
+En la app, el vidrio es la capa que flota sobre contenido que se mueve, y la tarjeta que va sobre una
+foto de la marca (abajo, «Sobre una foto»). Nunca va en el contenido, nunca vidrio sobre vidrio y
+nunca más de dos a la vez. **En la app el contraste lo garantiza el tinte, no el blur:** con el peor
+fondo detrás y aunque el desenfoque no se pinte, el texto permitido pasa.
 
 ### En las piezas
 
@@ -222,6 +222,30 @@ En CSS son `--iris-color-glass-bar`, `--iris-color-glass-panel`, `--iris-color-g
   con negro puro detrás, da #EBEBEA, apenas más claro que su `bg.selected` (#E9E9E9): todo lo que
   pasa sobre `bg.selected` pasa acá por construcción, glifos de estado incluidos.
 
+### Sobre una foto
+
+Donde la app recibe a alguien (el welcome), una foto de la marca (`photos/`) llena un panel y encima
+va una tarjeta de vidrio que muestra algo verdadero: la configuración de la persona, armándose con sus
+datos. Es la clase `.glass-photo`.
+
+- **Pasa con cualquier foto de la familia, sin medirla.** El tinte se mide con el peor fondo detrás,
+  como el panel: blanco puro en oscuro, negro puro en claro, y sin blur. Una foto nueva no pide un
+  número nuevo.
+- **Lleva `text.primary`, `text.secondary`, el CTA de tinta y el foco.** Ni `text.tertiary`, ni
+  texto rojo, ni glifos de estado. Lo pendiente va en `text.secondary`: lo distingue su marca, no un
+  gris más apagado.
+- **Sin línea de luz ni sombra:** lo que lo separa de la foto es el tinte y el borde fino.
+- **La foto va de fondo de todo el grupo.** De un panel o de una sección entera, nunca detrás de uno
+  solo de varios pares: dos planes iguales llevan el mismo tratamiento.
+
+| Token | Oscuro | Claro |
+|---|---|---|
+| `glass.photo.tint`: el tinte | `bg.canvas` (#0A0A09) al 76 % | `bg.canvas` (#FAFAF9) al 80 % |
+| `glass.photo.rim`: el borde de 1 px | blanco al 10 % | `brand.black` al 8 % |
+| `glass.blur` · `glass.saturate` | 24 px · 1,4 | igual |
+
+Con el peor fondo detrás, `text.secondary` queda en 5,16:1 en oscuro y en 5,05:1 en claro.
+
 ### Dónde sí y dónde no
 
 | Sí | No |
@@ -230,6 +254,7 @@ En CSS son `--iris-color-glass-bar`, `--iris-color-glass-panel`, `--iris-color-g
 | La paleta ⌘K, **sin cortina detrás**: con el `backdrop` el vidrio desaparece, así que va uno de los dos. | Las piezas estáticas de la app (OG, logo): sin movimiento detrás, el vidrio es un dibujo de vidrio. Las de redes y la landing lo usan como material, a propósito (arriba, «En las piezas»). |
 | Popovers y menús. | La tarjeta de aprobación adentro del feed: ahí es contenido. |
 | La tarjeta de aprobación cuando flota sobre el contenido. Adentro todo es sólido: el CTA de tinta y el ghost. | Vidrio sobre vidrio, o más de dos vidrios a la vez. Nada a pantalla completa. |
+| La tarjeta sobre una foto de la marca, con un dato real (`.glass-photo`). | Una foto detrás de uno solo de varios pares, o una tarjeta de adorno sin un dato. |
 
 - El vidrio aparece y se va con `opacity` en el mismo elemento que lleva el vidrio. Si un padre anima
   `filter` u `opacity`, el hijo deja de difuminar.

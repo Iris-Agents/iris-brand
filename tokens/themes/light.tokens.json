@@ -60,6 +60,10 @@
       "panel": {"$type": "color", "$value": "{color.alpha.neutral-light-1-94}", "$description": "Tinte del panel que flota (⌘K sin cortina, popover, la aprobación que flota): bg.raised al 94 %. Todo lo que pasa sobre los fondos pasa acá, aun con el peor fondo detrás."},
       "rim": {"$type": "color", "$value": "{color.alpha.neutral-light-10-20}", "$description": "Borde de 1px del vidrio. En claro, text.primary al 20 %."},
       "specular": {"$type": "color", "$value": "{color.alpha.white-70}", "$description": "Línea de luz de 1px, inset, en el borde de arriba. Es luz, no sombra."},
+      "photo": {
+        "tint": {"$type": "color", "$value": "{color.alpha.neutral-light-1-80}", "$description": "El tinte del vidrio sobre una foto de la marca (.glass-photo): bg.canvas al 80 %. Con negro puro detrás y sin blur pasan text.primary, text.secondary, el CTA de tinta y el foco: así pasa con cualquier foto de la familia sin medirla (test/glass.test.mjs)."},
+        "rim": {"$type": "color", "$value": "{color.alpha.neutral-dark-1-8}", "$description": "Borde de 1px del vidrio sobre una foto. En claro, el negro de marca al 8 %. Sin línea de luz ni sombra."}
+      },
       "marketing": {
         "canvas": {"$type": "color", "$value": "{color.brand.day-white}", "$description": "El piso de una pieza de redes o de la landing, debajo de la luz y el vidrio. En claro es el blanco de día, un poco más gris que bg.canvas."},
         "tint": {"$type": "color", "$value": "{color.alpha.white-50}", "$description": "El tinte del vidrio de redes y de la landing (.glass-marketing): blanco al 50 %, más transparente que el de la app para que la luz se vea a través. Con la luz detrás pasan text.primary, text.secondary, la frase, el acento, los glifos de estado, el CTA y los colores de los gráficos; text.tertiary y el texto rojo, sólo donde no hay luz detrás (test/glass.test.mjs). Sobre una foto no lo garantiza: capítulo 15."},
