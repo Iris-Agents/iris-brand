@@ -107,7 +107,7 @@ Mientras esté a la vista, el botón principal de esa pantalla va con borde.
 
 ## 5.4 La escala
 
-Doce estilos, los de la pantalla: la app, la landing y los documentos. El tracking se calcula una vez
+Trece estilos, los de la pantalla: la app, la landing y los documentos. El tracking se calcula una vez
 con la regla de su familia y vive en cada estilo, en px.
 
 **Una pieza de redes de 1080 px no usa esta escala.** Se ve a un tercio de su tamaño, así que elige
@@ -121,6 +121,7 @@ tamaño de `pieces/redes/plantillas.md`.
 | `headline.hero.second` | Segunda línea del hero y de la OG | firma | 64 / 1,05 | 400 | −0,01em (−0,64 px) |
 | `headline.section.first` | Primera línea de una sección y del banner; el hero en pantallas angostas | sans | 40 / 1,1 | 500 | −0,015em (−0,6 px) |
 | `headline.section.second` | Segunda línea del mismo titular | firma | 40 / 1,1 | 400 | −0,01em (−0,4 px) |
+| `heading` | El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase en `copy.body` | sans | 32 / 1,2 | 500 | −0,015em (−0,48 px) |
 | `title` | Título de una entidad en la app; título de card en la landing | sans | 18 / 1,35 | 500 | −0,01em (−0,18 px) |
 | `copy.lede` | La bajada del hero, hasta 60 caracteres por línea | sans | 18 / 1,55 | 400 | −0,01em (−0,18 px) |
 | `copy.body` | Cuerpo de la landing, de los documentos y de los legales, hasta 66 | sans | 16 / 1,6 | 400 | −0,01em (−0,16 px) |
@@ -138,7 +139,7 @@ El largo de línea está en `layout.measure.lede` (60), `layout.measure.prose` (
 | Familia y tamaño | Tracking |
 |---|---|
 | Plex Sans de 13 a 24 px | −0,01em |
-| Plex Sans a 40 px | −0,015em |
+| Plex Sans de 25 a 40 px | −0,015em |
 | Plex Sans a 64 px | −0,02em |
 | Plex Sans a 12 px | 0, salvo el eyebrow |
 | Eyebrow | +0,08em |

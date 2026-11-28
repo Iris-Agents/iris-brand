@@ -159,7 +159,7 @@ test, sin red: los esquemas están en `test/schemas/`. Frena cuando:
    la frase y `data.highlight`, o la luz de monocromo deja de ser `border.default`;
 4. alguno de los 189 pares de contraste baja de su mínimo sobre cualquier fondo de su modo: WCAG
    2.2 AA, y 7:1 para la firma sobre el sello de marketing (capítulo 04, 4.4, y capítulo 13);
-5. no son doce estilos, aparece un peso fuera de 400 y 500, algo baja de 12 px, un estilo no cumple
+5. no son trece estilos, aparece un peso fuera de 400 y 500, algo baja de 12 px, un estilo no cumple
    la regla de tracking de su familia, el tracking de la firma (`font.tracking.signature`) deja de
    ser −0,01em, o las dos líneas de un titular no comparten tamaño e interlineado;
 6. la firma, como texto, aparece por debajo de 32 px, fuera del peso 400 o fuera de la segunda línea

@@ -195,8 +195,8 @@ describe("tipografía", () => {
 		if (size <= 40) return -0.015;
 		return -0.02;
 	};
-	test("son doce estilos, con sólo los pesos 400 y 500", () => {
-		assert.equal(styles.length, 12);
+	test("son trece estilos, con sólo los pesos 400 y 500", () => {
+		assert.equal(styles.length, 13);
 		for (const [id, { value }] of styles) assert.ok([400, 500].includes(value.fontWeight), `${id}: peso ${value.fontWeight}`);
 		assert.deepEqual([...foundation.keys()].filter((id) => id.startsWith("font.weight.")), ["font.weight.regular", "font.weight.medium"]);
 	});

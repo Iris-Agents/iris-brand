@@ -275,6 +275,18 @@
   --iris-typography-eyebrow-letter-spacing: 0.96px;
   /* Antetítulo, en MAYÚSCULAS y text.tertiary. Sans, no mono: la mono en mayúsculas lee terminal. */
   --iris-typography-eyebrow-line-height: 1.4;
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading: var(--iris-typography-heading-font-weight) var(--iris-typography-heading-font-size)/var(--iris-typography-heading-line-height) var(--iris-typography-heading-font-family);
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading-font-family: var(--iris-font-family-sans);
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading-font-size: 32px;
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading-font-weight: var(--iris-font-weight-medium);
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading-letter-spacing: -0.48px;
+  /* El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla. */
+  --iris-typography-heading-line-height: 1.2;
   /* Primera línea del hero y de la OG, en text.primary. */
   --iris-typography-headline-hero-first: var(--iris-typography-headline-hero-first-font-weight) var(--iris-typography-headline-hero-first-font-size)/var(--iris-typography-headline-hero-first-line-height) var(--iris-typography-headline-hero-first-font-family);
   /* Primera línea del hero y de la OG, en text.primary. */

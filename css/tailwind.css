@@ -97,6 +97,10 @@
   --text-section-signature--line-height: var(--iris-typography-headline-section-second-line-height);
   --text-section-signature--letter-spacing: var(--iris-typography-headline-section-second-letter-spacing);
   --text-section-signature--font-weight: var(--iris-typography-headline-section-second-font-weight);
+  --text-heading: var(--iris-typography-heading-font-size);
+  --text-heading--line-height: var(--iris-typography-heading-line-height);
+  --text-heading--letter-spacing: var(--iris-typography-heading-letter-spacing);
+  --text-heading--font-weight: var(--iris-typography-heading-font-weight);
   --text-title: var(--iris-typography-title-font-size);
   --text-title--line-height: var(--iris-typography-title-line-height);
   --text-title--letter-spacing: var(--iris-typography-title-letter-spacing);

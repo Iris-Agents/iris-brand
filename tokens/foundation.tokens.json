@@ -97,7 +97,7 @@
     }
   },
   "typography": {
-    "$description": "Doce estilos. letterSpacing en px, calculado con la regla de cada familia: Plex 0 en 12px, -0,01em de 13 a 24px, -0,015em en 40px y -0,02em en 64px; la firma -0,01em; el eyebrow +0,08em. Abajo de layout.breakpoint.narrow el hero usa los estilos de section: no hay tipografía fluida.",
+    "$description": "Trece estilos. letterSpacing en px, calculado con la regla de cada familia: Plex 0 en 12px, -0,01em de 13 a 24px, -0,015em de 25 a 40px y -0,02em en 64px; la firma -0,01em; el eyebrow +0,08em. Abajo de layout.breakpoint.narrow el hero usa los estilos de section: no hay tipografía fluida.",
     "headline": {
       "hero": {
         "first": {"$type": "typography", "$value": {"fontFamily": "{font.family.sans}", "fontSize": {"value": 64, "unit": "px"}, "fontWeight": "{font.weight.medium}", "letterSpacing": {"value": -1.28, "unit": "px"}, "lineHeight": 1.05}, "$description": "Primera línea del hero y de la OG, en text.primary."},
@@ -108,6 +108,7 @@
         "second": {"$type": "typography", "$value": {"fontFamily": "{font.family.signature}", "fontSize": {"value": 40, "unit": "px"}, "fontWeight": "{font.weight.regular}", "letterSpacing": {"value": -0.4, "unit": "px"}, "lineHeight": 1.1}, "$description": "Segunda línea del mismo titular: la firma, sin bloque detrás, en el color de la frase (signature.phrase)."}
       }
     },
+    "heading": {"$type": "typography", "$value": {"fontFamily": "{font.family.sans}", "fontSize": {"value": 32, "unit": "px"}, "fontWeight": "{font.weight.medium}", "letterSpacing": {"value": -0.48, "unit": "px"}, "lineHeight": 1.2}, "$description": "El título de una pantalla de paso en la app (el welcome, el login, el permiso de un asistente), con su frase abajo en copy.body y text.secondary. Uno por pantalla."},
     "title": {"$type": "typography", "$value": {"fontFamily": "{font.family.sans}", "fontSize": {"value": 18, "unit": "px"}, "fontWeight": "{font.weight.medium}", "letterSpacing": {"value": -0.18, "unit": "px"}, "lineHeight": 1.35}, "$description": "Título de entidad en la app; título de card en la landing."},
     "copy": {
       "lede": {"$type": "typography", "$value": {"fontFamily": "{font.family.sans}", "fontSize": {"value": 18, "unit": "px"}, "fontWeight": "{font.weight.regular}", "letterSpacing": {"value": -0.18, "unit": "px"}, "lineHeight": 1.55}, "$description": "Bajada del hero, hasta layout.measure.lede."},

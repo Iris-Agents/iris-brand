@@ -17,7 +17,7 @@ hex al lado para que se lea; en código se usa siempre el token.
 | [02 · Nombre](02-nombre.md) | «Iris», «iris agents» e «Iris Agents»: cuándo va cada uno, cómo se nombran los agentes y lo que nunca se escribe. |
 | [03 · Logo e ícono](03-logo-e-icono.md) | Las tres piezas y cuándo va cada una, construcción, resguardo, tamaños mínimos, fondos, usos incorrectos y archivos. |
 | [04 · Color](04-color.md) | Blanco y negro con dos colores (el petróleo, el secundario, para los detalles; el ámbar, lo que te toca), los roles por modo, el contraste, los cinco estados, la luz y lo que está prohibido. |
-| [05 · Tipografía](05-tipografia.md) | Tres familias y dos pesos (600 y 700, sólo en redes y la landing), la regla de la firma, el titular de dos líneas con la frase en color, el sello que sale y la escala de doce estilos. |
+| [05 · Tipografía](05-tipografia.md) | Tres familias y dos pesos (600 y 700, sólo en redes y la landing), la regla de la firma, el titular de dos líneas con la frase en color, el sello que sale y la escala de trece estilos. |
 | [06 · Forma, espacio y movimiento](06-forma-espacio-movimiento.md) | Radios, bordes, elevación sin sombras, espaciado, controles, íconos, movimiento, el vidrio y la luz de fondo. |
 | [07 · Datos y gráficos](07-datos-y-graficos.md) | Cifras con fuente y fecha, series, tablas y lo que un gráfico de Iris no hace. |
 | [08 · Piezas propias](08-piezas-propias.md) | La tarjeta de aprobación, el feed «Hoy en tu cuenta», los glifos con su leyenda, la línea «tool · estado» y el intercambio. |
