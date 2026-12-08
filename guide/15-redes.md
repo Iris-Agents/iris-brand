@@ -263,3 +263,38 @@ El 2026-10-15 lo que no es propio de redes pasó a toda la marca:
 
 `vidrio.css` toma esos valores de los tokens, como hex con el nombre del token al lado o por su
 `var(--iris-…)`, y el test los ata (capítulo 14, 14.4).
+
+## 15.11 Los links: de dónde viene cada visita
+
+Todo link a iris-agents.com que se publica o se manda lleva parámetros UTM. Esto incluye un posteo,
+el link del perfil, un mail, un WhatsApp y un anuncio. Así se sabe qué canal trae a cada persona que
+prueba Iris. Lo decidió Franco el 2026-12-08.
+
+La landing guarda lo que trajo la visita en dos cookies de iris-agents.com: `iris_attribution`
+guarda la última visita con parámetros, e `iris_attribution_first`, la primera. Una visita sin
+parámetros no toca ninguna de las dos. La app las lee cuando la persona crea su cuenta; al
+2026-12-08 esa parte todavía no está hecha.
+
+**Los valores.** Van siempre en minúsculas, sin tildes ni espacios, con guiones entre palabras. Se
+usan siempre los mismos, porque un valor escrito de dos formas cuenta como dos orígenes.
+
+| Parámetro | Qué dice | Valores |
+|---|---|---|
+| `utm_source` | Dónde estaba la persona | `linkedin` · `instagram` · `facebook` · `tiktok` · `youtube` · `whatsapp` · `email` · `meta` (la pauta) |
+| `utm_medium` | Cómo le llegó | `social` (lo que publicamos) · `outreach` (lo que le escribimos a alguien) · `paid` (lo que se paga) |
+| `utm_campaign` | Para qué fue | `posteos` · `perfil` · `agencias` · en la pauta, la campaña |
+| `utm_content` | Qué pieza fue | El tema del posteo en una o dos palabras (`arca`, `una-pregunta`); cada posteo, un nombre que no se repite |
+
+**Los links de cada lugar.**
+
+| Dónde | Link |
+|---|---|
+| Un posteo de LinkedIn, en el primer comentario | `https://iris-agents.com/?utm_source=linkedin&utm_medium=social&utm_campaign=posteos&utm_content=arca` |
+| El perfil de LinkedIn | `https://iris-agents.com/?utm_source=linkedin&utm_medium=social&utm_campaign=perfil` |
+| Un mail a una agencia | `https://iris-agents.com/?utm_source=email&utm_medium=outreach&utm_campaign=agencias` |
+| Un WhatsApp a una agencia | `https://iris-agents.com/?utm_source=whatsapp&utm_medium=outreach&utm_campaign=agencias` |
+| Un anuncio de Meta | En «Parámetros de URL» del anuncio: `utm_source=meta&utm_medium=paid&utm_campaign={{campaign.name}}&utm_content={{ad.name}}`. Meta reemplaza los nombres y suma `fbclid` solo. |
+
+Las otras redes siguen la misma forma: la bio de Instagram es `utm_source=instagram`,
+`utm_medium=social` y `utm_campaign=perfil`. Un link acortado o un QR llevan los mismos parámetros
+adentro.
