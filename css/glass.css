@@ -1,143 +1,22 @@
 /*
-  iris · el vidrio ahumado y la luz de fondo: la única hoja del material. Lee las variables de
-  dist/tokens.css (importala antes); acá no hay un solo valor de color.
-
-  En la app va en lo que flota sobre contenido que se mueve y, sobre una foto de la marca, en la
-  tarjeta que muestra un dato real (.glass-photo). Nunca en el contenido (feed, cards, tablas, chat,
-  formularios), nunca vidrio sobre vidrio y nunca más de dos a la vez. Es el único blur del sistema,
-  y no se anima: aparece y se va con opacity. En redes y en la landing el vidrio es el soporte de la
-  pieza (capítulo 15): .glass-marketing. La forma de cada pieza (marco, contexto, pie) la pone su
-  propia hoja; el material sale de acá.
-
-  - .glass-bar    la barra que flota (la nav de la landing). Sólo text.primary, text.secondary,
-                  el acento en un detalle, el CTA de tinta sólido y el foco: ni texto gris, ni
-                  texto rojo, ni bordes de control, ni glifos de estado. Si hacen falta, es un
-                  panel.
-  - .glass-panel  lo que flota con texto (⌘K sin cortina, popovers, la aprobación cuando flota).
-                  El tinte es bg.raised al 94 %: todo lo que pasa sobre los fondos pasa acá.
-  - .glass-photo  la tarjeta sobre una foto de la marca (photos/): la configuración que se arma en el
-                  welcome. Lleva text.primary, text.secondary, el CTA de tinta y el foco: ni texto
-                  gris, ni glifos de estado. Sin línea de luz ni sombra. La foto va de fondo de un
-                  panel o de una sección entera, nunca detrás de uno solo de varios pares.
-  - .glass-backlight  la luz de fondo: un círculo de color que se apaga hacia afuera, detrás del
-                      vidrio. Una sola por pantalla, decorativa (aria-hidden) y quieta. El color va
-                      por su modificador: -iris (petróleo, la de siempre), -attention (ámbar, lo
-                      que te toca, sólo con una decisión pendiente) o -neutral (monocromo). Dónde va
-                      y su tamaño los pone la pantalla; nada se lee sobre ella sin un vidrio encima.
-  - .glass-marketing  el vidrio de redes y de la landing: más transparente que el de la app, con
-                      un brillo diagonal bajo y sin sombra. Con la luz detrás pasan text.primary,
-                      text.secondary, la frase, el acento, los glifos de estado, el CTA y los
-                      colores de los gráficos; text.tertiary y el texto rojo, sólo donde no hay
-                      luz detrás. Sobre una foto, el tinte no alcanza: lo que va encima lo dice el
-                      capítulo 15.
-
-  El contraste lo garantiza el tinte, no el blur: con el peor fondo detrás y sin desenfoque, el
-  texto permitido igual pasa (lo mide test/glass.test.mjs; en .glass-marketing, el peor fondo es el
-  centro de la luz). Sin lente ni refracción: el filtro SVG sólo lo pinta Chromium y @supports no lo
-  detecta.
+  Iris · la tarjeta de vidrio sobre una foto de la marca (photos/). Lee las variables de tokens.css.
 */
 
-/* La luz es un degradé radial, no un blur: no cuesta nada pintarla y se ve igual en todos lados. */
-.glass-backlight {
-  position: absolute;
-  z-index: 0;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.glass-backlight-iris {
-  background-image: radial-gradient(closest-side, var(--iris-color-backlight-iris), transparent);
-}
-
-.glass-backlight-attention {
-  background-image: radial-gradient(closest-side, var(--iris-color-backlight-attention), transparent);
-}
-
-.glass-backlight-neutral {
-  background-image: radial-gradient(closest-side, var(--iris-color-backlight-neutral), transparent);
-}
-
-/* Sin backdrop-filter: la superficie lisa de siempre (nivel 2: raised + border.default). */
-.glass-bar,
-.glass-panel {
-  background-color: var(--iris-color-bg-raised);
-  border: var(--iris-border-width-hairline) solid var(--iris-color-border-default);
-}
-
-/* El vidrio sobre una foto: el tinte solo ya pasa con el peor fondo detrás, así que sin backdrop-filter
-   queda el mismo tinte. */
 .glass-photo {
   background-color: var(--iris-color-glass-photo-tint);
   border: var(--iris-border-width-hairline) solid var(--iris-color-glass-photo-rim);
 }
 
-/*
-  El vidrio de redes y de la landing. La posición, el radio y el padding los pone la pieza; el
-  brillo va en ::before, detrás del contenido.
-*/
-.glass-marketing {
-  position: relative;
-  isolation: isolate;
-  background-color: var(--iris-color-glass-marketing-fallback);
-  border: var(--iris-border-width-hairline) solid var(--iris-color-glass-marketing-rim);
-  box-shadow: inset 0 var(--iris-border-width-hairline) 0 var(--iris-color-glass-marketing-specular); /* luz, no sombra */
-}
-
-.glass-marketing::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  border-radius: inherit;
-  pointer-events: none;
-  background-image: linear-gradient(140deg, var(--iris-color-glass-marketing-sheen-start), transparent 36%, transparent 72%, var(--iris-color-glass-marketing-sheen-end));
-}
-
 @supports (backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px)) {
-  .glass-marketing {
-    background-color: var(--iris-color-glass-marketing-tint);
-    -webkit-backdrop-filter: blur(var(--iris-glass-marketing-blur)) saturate(var(--iris-glass-marketing-saturate));
-    backdrop-filter: blur(var(--iris-glass-marketing-blur)) saturate(var(--iris-glass-marketing-saturate));
-  }
-
-  .glass-bar,
-  .glass-panel {
-    border-color: var(--iris-color-glass-rim);
-    box-shadow: inset 0 var(--iris-border-width-hairline) 0 var(--iris-color-glass-specular); /* luz, no sombra */
-    -webkit-backdrop-filter: blur(var(--iris-glass-blur)) saturate(var(--iris-glass-saturate));
-    backdrop-filter: blur(var(--iris-glass-blur)) saturate(var(--iris-glass-saturate));
-  }
-
-  .glass-bar {
-    background-color: var(--iris-color-glass-bar);
-  }
-
-  .glass-panel {
-    background-color: var(--iris-color-glass-panel);
-  }
-
   .glass-photo {
     -webkit-backdrop-filter: blur(var(--iris-glass-blur)) saturate(var(--iris-glass-saturate));
     backdrop-filter: blur(var(--iris-glass-blur)) saturate(var(--iris-glass-saturate));
   }
 }
 
-/*
-  La preferencia de quien mira gana y vuelve a la superficie lisa. Safari no expone «Reducir
-  transparencia» a la web (WebKit 175497): ahí el vidrio queda puesto y el tinte sostiene el
-  contraste solo.
-*/
+/* Quien pide menos transparencia o más contraste ve la superficie lisa. */
 @media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
-  .glass-backlight,
-  .glass-marketing::before {
-    display: none;
-  }
-
-  .glass-bar,
-  .glass-panel,
-  .glass-photo,
-  .glass-marketing {
+  .glass-photo {
     background-color: var(--iris-color-bg-raised);
     border-color: var(--iris-color-border-default);
     box-shadow: none;
@@ -147,15 +26,7 @@
 }
 
 @media (forced-colors: active) {
-  .glass-backlight,
-  .glass-marketing::before {
-    display: none;
-  }
-
-  .glass-bar,
-  .glass-panel,
-  .glass-photo,
-  .glass-marketing {
+  .glass-photo {
     background-color: Canvas;
     border-color: CanvasText;
     box-shadow: none;

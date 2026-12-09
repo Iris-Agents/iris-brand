@@ -1,39 +1,24 @@
 {
   "name": "iris-brand",
-  "description": "El sistema de marca de iris: design tokens DTCG 2025.10, el CSS ya generado, las fuentes, el logo y el manual.",
+  "description": "La marca de Iris: el CSS, las fuentes, el logo y las fotos.",
   "private": false,
   "type": "module",
   "license": "MIT",
   "exports": {
-    "./tokens.css": "./dist/tokens.css",
+    "./tokens.css": "./css/tokens.css",
     "./tailwind.css": "./css/tailwind.css",
     "./fonts.css": "./css/fonts.css",
     "./glass.css": "./css/glass.css",
-    "./signature.css": "./css/signature.css",
     "./logo/*": "./logo/*",
     "./fonts/*": "./fonts/*",
-    "./photos/*": "./photos/*",
-    "./pieces/*": "./pieces/*"
+    "./photos/*": "./photos/*"
   },
   "files": [
-    "dist",
     "css",
     "fonts",
     "logo",
-    "photos",
-    "pieces",
-    "tokens"
+    "photos"
   ],
-  "scripts": {
-    "build": "tz build && pnpm test",
-    "test": "node --test test/*.test.mjs"
-  },
-  "devDependencies": {
-    "@terrazzo/cli": "2.7.1",
-    "@terrazzo/parser": "2.7.1",
-    "@terrazzo/plugin-css": "2.7.1",
-    "colorjs.io": "0.7.1"
-  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Iris-Agents/iris-brand.git"

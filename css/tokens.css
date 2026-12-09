@@ -1,0 +1,158 @@
+/*
+  Iris · los colores, la letra, la forma y el movimiento, como variables. Oscuro es la marca y el modo por
+  defecto; claro, para cuando hace falta (data-theme="light", o la preferencia del sistema).
+*/
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --iris-border-focus-offset: 2px;
+  --iris-border-focus-width: 2px;
+  --iris-border-width-hairline: 1px;
+  --iris-color-action-destructive: #e66e68;
+  --iris-color-action-primary: #ededed;
+  --iris-color-backdrop: #00000099;
+  --iris-color-bg-canvas: #0a0a09;
+  --iris-color-bg-hover: #1f1f1f;
+  --iris-color-bg-raised: #181818;
+  --iris-color-bg-selected: #262626;
+  --iris-color-bg-surface: #111111;
+  --iris-color-border-control: #717171;
+  --iris-color-border-default: #393939;
+  --iris-color-border-subtle: #2b2b2b;
+  --iris-color-focus: #ededed;
+  --iris-color-glass-marketing-divider: #ffffff1f;
+  --iris-color-glass-marketing-fill: #ffffff0f;
+  --iris-color-glass-marketing-rim: #ffffff2b;
+  --iris-color-glass-photo-rim: #ffffff1a;
+  --iris-color-glass-photo-tint: #0a0a09c2;
+  --iris-color-link-underline: #717171;
+  --iris-color-selection: #393939;
+  --iris-color-status-attention: #f7ac4d;
+  --iris-color-status-failed: #e66e68;
+  --iris-color-status-working: #50a064;
+  --iris-color-text-on-action: #0a0a09;
+  --iris-color-text-primary: #ededed;
+  --iris-color-text-secondary: #bebebe;
+  --iris-color-text-tertiary: #9a9a9a;
+  --iris-duration-base: 180ms;
+  --iris-duration-fast: 120ms;
+  --iris-duration-pulse: 1200ms;
+  --iris-easing-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --iris-easing-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --iris-font-family-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", "Menlo", monospace;
+  --iris-font-family-sans: "IBM Plex Sans", "IBM Plex Sans Fallback", sans-serif;
+  --iris-font-weight-medium: 500;
+  --iris-font-weight-regular: 400;
+  --iris-glass-blur: 24px;
+  --iris-glass-saturate: 1.4;
+  --iris-layout-measure-prose: 66;
+  --iris-link-underline-offset: 3px;
+  --iris-opacity-disabled: 0.4;
+  --iris-opacity-hover: 0.9;
+  --iris-radius-card: 8px;
+  --iris-radius-chip: 4px;
+  --iris-radius-control: 6px;
+  --iris-radius-panel: 12px;
+  --iris-size-control-comfortable: 40px;
+  --iris-typography-copy-body-font-size: 16px;
+  --iris-typography-copy-body-font-weight: var(--iris-font-weight-regular);
+  --iris-typography-copy-body-letter-spacing: -0.16px;
+  --iris-typography-copy-body-line-height: 1.6;
+  --iris-typography-copy-lede-font-size: 18px;
+  --iris-typography-copy-lede-font-weight: var(--iris-font-weight-regular);
+  --iris-typography-copy-lede-letter-spacing: -0.18px;
+  --iris-typography-copy-lede-line-height: 1.55;
+  --iris-typography-copy-ui: var(--iris-typography-copy-ui-font-weight) var(--iris-typography-copy-ui-font-size)/var(--iris-typography-copy-ui-line-height) var(--iris-typography-copy-ui-font-family);
+  --iris-typography-copy-ui-font-family: var(--iris-font-family-sans);
+  --iris-typography-copy-ui-font-size: 13px;
+  --iris-typography-copy-ui-font-weight: var(--iris-font-weight-regular);
+  --iris-typography-copy-ui-letter-spacing: -0.13px;
+  --iris-typography-copy-ui-line-height: 1.5;
+  --iris-typography-eyebrow-font-size: 12px;
+  --iris-typography-eyebrow-font-weight: var(--iris-font-weight-medium);
+  --iris-typography-eyebrow-letter-spacing: 0.96px;
+  --iris-typography-eyebrow-line-height: 1.4;
+  --iris-typography-heading-font-size: 32px;
+  --iris-typography-heading-font-weight: var(--iris-font-weight-medium);
+  --iris-typography-heading-letter-spacing: -0.48px;
+  --iris-typography-heading-line-height: 1.2;
+  --iris-typography-headline-section-first-font-size: 40px;
+  --iris-typography-headline-section-first-font-weight: var(--iris-font-weight-medium);
+  --iris-typography-headline-section-first-letter-spacing: -0.6px;
+  --iris-typography-headline-section-first-line-height: 1.1;
+  --iris-typography-label-font-size: 13px;
+  --iris-typography-label-font-weight: var(--iris-font-weight-medium);
+  --iris-typography-label-letter-spacing: -0.13px;
+  --iris-typography-label-line-height: 1.4;
+  --iris-typography-mono-font-size: 12px;
+  --iris-typography-mono-font-weight: var(--iris-font-weight-regular);
+  --iris-typography-mono-letter-spacing: 0px;
+  --iris-typography-mono-line-height: 1.5;
+  --iris-typography-title-font-size: 18px;
+  --iris-typography-title-font-weight: var(--iris-font-weight-medium);
+  --iris-typography-title-letter-spacing: -0.18px;
+  --iris-typography-title-line-height: 1.35;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --iris-color-action-destructive: #bc3732;
+  --iris-color-action-primary: #191919;
+  --iris-color-backdrop: #0000004d;
+  --iris-color-bg-canvas: #fafaf9;
+  --iris-color-bg-hover: #f0f0f0;
+  --iris-color-bg-raised: #fafaf9;
+  --iris-color-bg-selected: #e9e9e9;
+  --iris-color-bg-surface: #fafaf9;
+  --iris-color-border-control: #848484;
+  --iris-color-border-default: #cecece;
+  --iris-color-border-subtle: #e3e3e3;
+  --iris-color-focus: #191919;
+  --iris-color-glass-marketing-divider: #0a0a0914;
+  --iris-color-glass-marketing-fill: #ffffff9e;
+  --iris-color-glass-marketing-rim: #ffffffcc;
+  --iris-color-glass-photo-rim: #0a0a0914;
+  --iris-color-glass-photo-tint: #fafaf9cc;
+  --iris-color-link-underline: #848484;
+  --iris-color-selection: #dbdbdb;
+  --iris-color-status-attention: #ad721c;
+  --iris-color-status-failed: #bc3732;
+  --iris-color-status-working: #266739;
+  --iris-color-text-on-action: #fafaf9;
+  --iris-color-text-primary: #191919;
+  --iris-color-text-secondary: #4d4d4d;
+  --iris-color-text-tertiary: #676767;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+    --iris-color-action-destructive: #bc3732;
+    --iris-color-action-primary: #191919;
+    --iris-color-backdrop: #0000004d;
+    --iris-color-bg-canvas: #fafaf9;
+    --iris-color-bg-hover: #f0f0f0;
+    --iris-color-bg-raised: #fafaf9;
+    --iris-color-bg-selected: #e9e9e9;
+    --iris-color-bg-surface: #fafaf9;
+    --iris-color-border-control: #848484;
+    --iris-color-border-default: #cecece;
+    --iris-color-border-subtle: #e3e3e3;
+    --iris-color-focus: #191919;
+    --iris-color-glass-marketing-divider: #0a0a0914;
+    --iris-color-glass-marketing-fill: #ffffff9e;
+    --iris-color-glass-marketing-rim: #ffffffcc;
+    --iris-color-glass-photo-rim: #0a0a0914;
+    --iris-color-glass-photo-tint: #fafaf9cc;
+    --iris-color-link-underline: #848484;
+    --iris-color-selection: #dbdbdb;
+    --iris-color-status-attention: #ad721c;
+    --iris-color-status-failed: #bc3732;
+    --iris-color-status-working: #266739;
+    --iris-color-text-on-action: #fafaf9;
+    --iris-color-text-primary: #191919;
+    --iris-color-text-secondary: #4d4d4d;
+    --iris-color-text-tertiary: #676767;
+  }
+}
