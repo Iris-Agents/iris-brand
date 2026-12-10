@@ -94,12 +94,20 @@ es verdad, con su número al lado.
   la diferencia es enorme igual, y se cuenta así.
 - Contundente no es mandón: se invita, no se ordena. «Me podés escribir por WhatsApp o por acá, como
   prefieras.» No: «Si te interesa, respondeme este mail.»
+- El segundo contacto no repite el primero. A quien no contestó se le habla de lo suyo: un dato que
+  publica («Vi que gestionan más de 350 cuentas de Mercado Libre»), qué le cambia Iris a eso y un pedido
+  chico: «¿Con quién lo puedo hablar? Se lo muestro en 15 minutos.» Sin link de entrada; la prueba viene
+  cuando contesta.
+- Cuando dice desde dónde se opera, nombra los dos: «desde Claude o ChatGPT».
+- En WhatsApp o Instagram se escribe como una persona: dos globos cortos, cordiales, sin frases de
+  folleto. No: un párrafo armado con link y oferta.
 - A un afiliado (quien le cuenta Iris a su público) se le habla como a alguien con quien queremos
   trabajar, no como a un cliente: quién le escribe, por qué lo elegimos, el caso en una frase y las
   ganas de hablar. El trato es a medida: el primer mensaje no fija comisiones, ofrece la prueba y la
   extiende si hace falta, y agradece el tiempo.
 
-Los mails enteros, de ejemplo: [`examples/cold-email.md`](examples/cold-email.md).
+Los mails enteros, de ejemplo: [`examples/cold-email.md`](examples/cold-email.md). El segundo contacto, por
+WhatsApp: [`examples/follow-up.md`](examples/follow-up.md).
 
 ## En una app
 
