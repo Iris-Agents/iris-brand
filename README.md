@@ -74,6 +74,33 @@ marca es oscura; el claro se usa cuando hace falta.
 - Cuenta lo que Iris hace, no cómo está hecho por dentro.
 - La oferta es «Probalo 14 días gratis».
 
+## Contundencia
+
+Cuando Iris se presenta o vende (un mail, un anuncio, un posteo, una respuesta), dice lo más grande que
+es verdad, con su número al lado.
+
+- La operativa entera, no una función: «Con Iris una agencia hace en un día lo que hoy le lleva semanas
+  a un equipo.» No: «Podés ver qué publicaciones pierden plata.»
+- Un caso real con su número: «40.000 publicaciones gestionadas en un día, todo desde Claude: precios,
+  promos, márgenes, publicaciones nuevas y analítica.» El cliente no se nombra sin su permiso.
+- Una imagen que se entiende sola: «Un experto de Mercado Libre para cada producto, disponible las 24
+  horas y que no se cansa.»
+- Empieza por quien lee: por qué se le escribe y qué le cambia. No: «Armé Iris, un conector de Mercado
+  Libre…».
+- El título es el resultado para esa persona. A una agencia: «Todas tus cuentas de Mercado Libre, en un
+  solo Claude.» A un vendedor: «Un experto de IA en cada producto de tu Mercado Libre, las 24 horas.»
+  No: «¿Qué publicaciones te hacen perder plata?».
+- Sin prometer de más: Iris no trabaja sola. Se le pide en un chat y lo que se repite queda en rutinas;
+  la diferencia es enorme igual, y se cuenta así.
+- Contundente no es mandón: se invita, no se ordena. «Me podés escribir por WhatsApp o por acá, como
+  prefieras.» No: «Si te interesa, respondeme este mail.»
+- A un afiliado (quien le cuenta Iris a su público) se le habla como a alguien con quien queremos
+  trabajar, no como a un cliente: quién le escribe, por qué lo elegimos, el caso en una frase y las
+  ganas de hablar. El trato es a medida: el primer mensaje no fija comisiones, ofrece la prueba y la
+  extiende si hace falta, y agradece el tiempo.
+
+Los mails enteros, de ejemplo: [`examples/cold-email.md`](examples/cold-email.md).
+
 ## En una app
 
 ```sh
