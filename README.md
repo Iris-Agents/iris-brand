@@ -35,6 +35,10 @@ lo que se cuenta. Van en todo.
 Se hacen en Sunra con Midjourney: se pide el objeto nuevo y se pasa una de éstas como referencia de
 estilo. Están en [`illustrations/`](illustrations/).
 
+Toda imagen de la marca, ilustración o fondo, la genera un modelo de imagen en Sunra y se usa como sale:
+no se arma ni se retoca con código (ni desenfoques, ni recortes, ni filtros). Si no sirve, se genera
+otra.
+
 ## Fondos
 
 Manchas de color: pétalos de iris tan desenfocados que la flor no se reconoce, en azul índigo, violeta,
@@ -44,10 +48,12 @@ nítidas, con sus venas, ni de la textura del grafito.
 
 <img src="photos/iris.jpg" width="60%" alt="Manchas de azul, violeta, lavanda y durazno">
 
-- Uno nuevo se hace en Sunra con Midjourney, con `iris.jpg` de referencia de estilo, pidiendo «no
-  recognizable flower, no grain, no texture».
-- El grano lo pone la pieza, encima y fino. Si la foto se estira a lo ancho de una pantalla, primero se
-  le saca el suyo (`ffmpeg -i foto.jpg -vf gblur=sigma=4 lisa.jpg`): estirado, se ve grueso.
+- Uno nuevo se hace en Sunra con Midjourney, en la proporción del lugar donde va (16:9 una banda, 3:2
+  una tarjeta, 1:1 un cuadrado), con `iris.jpg` de referencia de estilo con peso bajo (0.7: con más,
+  copia su grano) y pidiendo «like an iris flower seen completely out of focus through frosted glass,
+  nothing in focus, creamy smooth gradients, no grain, no texture».
+- Sale lisa y el grano lo pone la pieza, encima y fino: el grano que trae una foto se agranda cuando se
+  estira a lo ancho de una pantalla y se ve grueso.
 
 ## Posteos
 
