@@ -33,8 +33,21 @@ lo que se cuenta. Van en todo.
 </p>
 
 Se hacen en Sunra con Midjourney: se pide el objeto nuevo y se pasa una de éstas como referencia de
-estilo. Están en [`illustrations/`](illustrations/); las fotos de fondo, con grano, en
-[`photos/`](photos/).
+estilo. Están en [`illustrations/`](illustrations/).
+
+## Fondos
+
+Manchas de color: pétalos de iris tan desenfocados que la flor no se reconoce, en azul índigo, violeta,
+lavanda y una luz durazno, con degradés suaves. Es la foto con la que se pintan los posteos,
+[`photos/iris.jpg`](photos/iris.jpg). Va la misma en el modo claro y en el oscuro. Nada de flores
+nítidas, con sus venas, ni de la textura del grafito.
+
+<img src="photos/iris.jpg" width="60%" alt="Manchas de azul, violeta, lavanda y durazno">
+
+- Uno nuevo se hace en Sunra con Midjourney, con `iris.jpg` de referencia de estilo, pidiendo «no
+  recognizable flower, no grain, no texture».
+- El grano lo pone la pieza, encima y fino. Si la foto se estira a lo ancho de una pantalla, primero se
+  le saca el suyo (`ffmpeg -i foto.jpg -vf gblur=sigma=4 lisa.jpg`): estirado, se ve grueso.
 
 ## Posteos
 
