@@ -64,10 +64,8 @@ el gráfico con los números reales del caso, pintado con una foto de Sunra.
 
 El texto sigue la voz y la contundencia de abajo, y además:
 
-- Ninguna frase se repite de un posteo a otro: ni el cierre («Mandáselo a un vendedor que conozcas»,
-  «Guardalo para…») ni las de folleto («sin entrar a ningún panel», «a la hora que sea»).
-- Que Iris es independiente de Mercado Libre se dice una vez, al final y en chico. Nunca es la primera
-  línea.
+- Las frases de folleto no se repiten de un posteo a otro («sin entrar a ningún panel», «a la hora que
+  sea»).
 - El link va en el primer comentario (en Instagram, en la bio), con sus UTM en minúscula y con guiones:
   `https://iris-agents.com/?utm_source=instagram&utm_medium=social&utm_campaign=posteos&utm_content=la-pieza`.
   `utm_source` es la red y `utm_content`, la pieza.
@@ -134,7 +132,7 @@ es verdad, con su número al lado.
   publica («Vi que gestionan más de 350 cuentas de Mercado Libre»), qué le cambia Iris a eso y un pedido
   chico: «¿Con quién lo puedo hablar? Se lo muestro en 15 minutos.» Sin link de entrada; la prueba viene
   cuando contesta.
-- Cuando dice desde dónde se opera, nombra los dos, ChatGPT primero: «desde ChatGPT o Claude».
+- Cuando dice desde dónde se opera, nombra los dos: «desde Claude o ChatGPT».
 - En WhatsApp o Instagram se escribe como una persona: dos globos cortos, cordiales, sin frases de
   folleto. No: un párrafo armado con link y oferta.
 - A un afiliado (quien le cuenta Iris a su público) se le habla como a alguien con quien queremos
