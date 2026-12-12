@@ -62,6 +62,16 @@ el gráfico con los números reales del caso, pintado con una foto de Sunra.
 
 <img src="examples/post-chart.jpg" width="60%" alt="Posteo: Diez días sin facturar, con el gráfico de las facturas por día">
 
+El texto sigue la voz y la contundencia de abajo, y además:
+
+- Ninguna frase se repite de un posteo a otro: ni el cierre («Mandáselo a un vendedor que conozcas»,
+  «Guardalo para…») ni las de folleto («sin entrar a ningún panel», «a la hora que sea»).
+- Que Iris es independiente de Mercado Libre se dice una vez, al final y en chico. Nunca es la primera
+  línea.
+- El link va en el primer comentario (en Instagram, en la bio), con sus UTM en minúscula y con guiones:
+  `https://iris-agents.com/?utm_source=instagram&utm_medium=social&utm_campaign=posteos&utm_content=la-pieza`.
+  `utm_source` es la red y `utm_content`, la pieza.
+
 ## Logo
 
 <p>
@@ -91,6 +101,13 @@ marca es oscura; el claro se usa cuando hace falta.
 - «Iris» con mayúscula. Mercado Libre se nombra como un hecho («tu cuenta de Mercado Libre»), sin su
   logo y sin sugerir que Iris es de ellos.
 - Cuenta lo que Iris hace, no cómo está hecho por dentro.
+- Iris no pide permiso ni espera un OK. Si el chat pregunta antes de un cambio, lo decide cada uno en
+  ChatGPT o Claude; lo que Iris cuida es que cada miembro haga sólo lo que su rol permite. «Vos decidís
+  si te pregunta antes de cada cambio.» No: «Lo que no autorizaste espera tu OK», ni una pantalla con
+  un botón «Aprobar».
+- Un número inventado para explicar lleva «Datos de ejemplo.» al lado. Sin esa nota, el número es de un
+  caso real.
+- Sin nombrar a la competencia ni decir «el único».
 - La oferta es «Probalo 14 días gratis».
 
 ## Contundencia
@@ -117,7 +134,7 @@ es verdad, con su número al lado.
   publica («Vi que gestionan más de 350 cuentas de Mercado Libre»), qué le cambia Iris a eso y un pedido
   chico: «¿Con quién lo puedo hablar? Se lo muestro en 15 minutos.» Sin link de entrada; la prueba viene
   cuando contesta.
-- Cuando dice desde dónde se opera, nombra los dos: «desde Claude o ChatGPT».
+- Cuando dice desde dónde se opera, nombra los dos, ChatGPT primero: «desde ChatGPT o Claude».
 - En WhatsApp o Instagram se escribe como una persona: dos globos cortos, cordiales, sin frases de
   folleto. No: un párrafo armado con link y oferta.
 - A un afiliado (quien le cuenta Iris a su público) se le habla como a alguien con quien queremos

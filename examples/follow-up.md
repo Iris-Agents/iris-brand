@@ -13,7 +13,7 @@ El segundo arranca con un dato que la agencia publica en su sitio, dice qué le 
 minutos:
 
 > Vi que gestionan más de {N} cuentas de Mercado Libre. Con Iris una persona opera todas esas cuentas
-> desde Claude o ChatGPT: precios, promos, márgenes y publicaciones nuevas. Lo que hoy le lleva semanas a
+> desde ChatGPT o Claude: precios, promos, márgenes y publicaciones nuevas. Lo que hoy le lleva semanas a
 > un equipo, en un día. ¿Con quién lo puedo hablar? Se lo muestro en 15 minutos
 
 El dato cambia con cada una, y el mensaje con él:
