@@ -1,6 +1,8 @@
 /*
   Iris · los colores, la letra, la forma y el movimiento, como variables. Oscuro es la marca y el modo por
-  defecto; claro, para cuando hace falta (data-theme="light", o la preferencia del sistema).
+  defecto; claro, para cuando hace falta (data-theme="light", o la preferencia del sistema). Los fondos, los
+  bordes y los grises del oscuro son los de Linear, medidos el 12/12: lo que flota y lo elegido, en blanco
+  transparente sobre el fondo, y las líneas de medio píxel.
 */
 
 :root,
@@ -8,33 +10,33 @@
   color-scheme: dark;
   --iris-border-focus-offset: 2px;
   --iris-border-focus-width: 2px;
-  --iris-border-width-hairline: 1px;
+  --iris-border-width-hairline: 0.5px;
   --iris-color-action-destructive: #e66e68;
-  --iris-color-action-primary: #ededed;
+  --iris-color-action-primary: #e5e5e6;
   --iris-color-backdrop: #00000099;
-  --iris-color-bg-canvas: #0a0a09;
-  --iris-color-bg-hover: #1f1f1f;
-  --iris-color-bg-raised: #181818;
-  --iris-color-bg-selected: #262626;
-  --iris-color-bg-surface: #111111;
-  --iris-color-border-control: #717171;
-  --iris-color-border-default: #393939;
-  --iris-color-border-subtle: #2b2b2b;
-  --iris-color-focus: #ededed;
+  --iris-color-bg-canvas: #08090a;
+  --iris-color-bg-hover: #ffffff0d;
+  --iris-color-bg-raised: #1c1d1f;
+  --iris-color-bg-selected: #ffffff14;
+  --iris-color-bg-surface: #0f1011;
+  --iris-color-border-control: #ffffff24;
+  --iris-color-border-default: #ffffff1f;
+  --iris-color-border-subtle: #ffffff14;
+  --iris-color-focus: #e5e5e6;
   --iris-color-glass-marketing-divider: #ffffff1f;
   --iris-color-glass-marketing-fill: #ffffff0f;
   --iris-color-glass-marketing-rim: #ffffff2b;
   --iris-color-glass-photo-rim: #ffffff1a;
-  --iris-color-glass-photo-tint: #0a0a09c2;
+  --iris-color-glass-photo-tint: #08090ac2;
   --iris-color-link-underline: #717171;
   --iris-color-selection: #393939;
   --iris-color-status-attention: #f7ac4d;
   --iris-color-status-failed: #e66e68;
   --iris-color-status-working: #50a064;
-  --iris-color-text-on-action: #0a0a09;
-  --iris-color-text-primary: #ededed;
-  --iris-color-text-secondary: #bebebe;
-  --iris-color-text-tertiary: #9a9a9a;
+  --iris-color-text-on-action: #08090a;
+  --iris-color-text-primary: #f7f8f8;
+  --iris-color-text-secondary: #d0d6e0;
+  --iris-color-text-tertiary: #8a8f98;
   --iris-duration-base: 180ms;
   --iris-duration-fast: 120ms;
   --iris-duration-pulse: 1200ms;

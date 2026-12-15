@@ -90,7 +90,8 @@ chico, va el ícono solo. En un texto, el nombre se escribe normal: Iris. Los ar
 <img src="examples/color-and-type.png" alt="IBM Plex Sans, el negro, la superficie, el blanco y los tres estados">
 
 Negro y blanco: el color lo traen las imágenes. El verde, el ámbar y el rojo sólo dicen un estado. La
-marca es oscura; el claro se usa cuando hace falta.
+marca es oscura; el claro se usa cuando hace falta. En el oscuro, los fondos, los bordes y los grises son
+los de Linear: tres negros apenas distintos, tres grises para el texto y líneas de medio píxel.
 
 ## Voz
 
